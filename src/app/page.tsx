@@ -68,7 +68,7 @@ export default function HomePage() {
     },
   ];
 
-  // 32주 시즌 진행 구조 타임라인 (최신 0.35.0 / DB 25 기준 6개 구간)
+  // 32주 시즌 진행 구조 타임라인 (최신 v0.37.8 / DB 26 기준 6개 구간)
   const seasonTimeline = [
     {
       step: "1단계",
@@ -297,7 +297,7 @@ export default function HomePage() {
 
         {/* 32주 규정 안내 노트 */}
         <div className="p-3 bg-[#FAF9FD] border border-[#DDD8E6] rounded-lg text-xs text-[#5A5468] leading-relaxed break-keep">
-          <strong className="text-[#321C4D]">안내:</strong> 최신 0.35.0(DB 25) 소스 기준으로 정규 12주차·24주차 나이 정산 및 중간 정비 1주가 포함된 32주 구조가 설계되었습니다. 구버전 클라이언트 배포판(0.30~0.34)의 경우 31주 구조로 진행될 수 있습니다.
+          <strong className="text-[#321C4D]">안내:</strong> 최신 공식 배포본 v0.37.8(DB 26) 기준으로 정규 12주차·24주차 나이 분산 정산(연간 +2세) 및 중간 정비 1주가 포함된 32주 구조(총 224일 고정 체계)가 적용됩니다. 구버전 클라이언트 배포판(0.30-0.34)의 경우 31주 구조로 진행될 수 있습니다.
         </div>
       </section>
 
