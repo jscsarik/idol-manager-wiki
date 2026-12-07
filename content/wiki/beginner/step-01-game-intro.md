@@ -51,5 +51,5 @@ status: "confirmed"
 ## 5. 관련 문서
 
 * [[introduction/overview|IDOL Manager 게임 개요 및 공식 소개]]
-* [[season/structure|시즌 32주 전체 구조 총괄]]
+* [[season/structure|시즌 30주 전체 구조 총괄]]
 * [[management/agencies|10대 기획사별 상세 프로필]]

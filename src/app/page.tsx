@@ -68,7 +68,7 @@ export default function HomePage() {
     },
   ];
 
-  // 32주 시즌 진행 구조 타임라인 (최신 v0.37.8 / DB 26 기준 6개 구간)
+  // 30주 시즌 진행 구조 타임라인 (최신 v0.37.12 / DB 36 기준 6개 구간)
   const seasonTimeline = [
     {
       step: "1단계",
@@ -82,7 +82,7 @@ export default function HomePage() {
       step: "2단계",
       title: "정규 전반기",
       period: "12주",
-      desc: "1~12주차 경기, 일요일 특별전 3회, 12주차 나이 +1",
+      desc: "1-12주차 경기, 일요일 특별전 3회, 12주차 나이 +1",
       slug: "season/regular-league",
       badge: "정규 리그",
     },
@@ -90,7 +90,7 @@ export default function HomePage() {
       step: "3단계",
       title: "중간 정비",
       period: "1주",
-      desc: "전반기 결산, 휴식 및 로스터 재정비 주간",
+      desc: "전반기 결산, 부상·피로 초기화, 금요일 한정 FA 개장",
       slug: "season/weekly-schedule",
       badge: "재정비",
     },
@@ -98,7 +98,7 @@ export default function HomePage() {
       step: "4단계",
       title: "정규 후반기",
       period: "12주",
-      desc: "13~24주차 경기, 특별전 3회, 24주차 나이 +1",
+      desc: "13-24주차 경기, 특별전 3회, 24주차 나이 +1",
       slug: "season/regular-league",
       badge: "순위 경쟁",
     },
@@ -106,15 +106,15 @@ export default function HomePage() {
       step: "5단계",
       title: "포스트시즌",
       period: "3주",
-      desc: "상위 4개 팀 스텝래더 토너먼트 및 11대 시상식",
+      desc: "상위 4개 팀 스텝래더, 11대 시상식, 우승 반지 수여",
       slug: "season/postseason",
       badge: "가을 축제",
     },
     {
       step: "6단계",
       title: "비시즌",
-      period: "3주",
-      desc: "신규 70명 유입, 3라운드 통합 드래프트, FA 시장",
+      period: "1주",
+      desc: "신규 70명 유입, 3R 통합 드래프트, FA 시장 (7일 압축)",
       slug: "season/offseason",
       badge: "전력 보강",
     },
@@ -295,9 +295,9 @@ export default function HomePage() {
           ))}
         </div>
 
-        {/* 32주 규정 안내 노트 */}
+        {/* 30주 규정 안내 노트 */}
         <div className="p-3 bg-[#FAF9FD] border border-[#DDD8E6] rounded-lg text-xs text-[#5A5468] leading-relaxed break-keep">
-          <strong className="text-[#321C4D]">안내:</strong> 최신 공식 배포본 v0.37.8(DB 26) 기준으로 정규 12주차·24주차 나이 분산 정산(연간 +2세) 및 중간 정비 1주가 포함된 32주 구조(총 224일 고정 체계)가 적용됩니다. 구버전 클라이언트 배포판(0.30-0.34)의 경우 31주 구조로 진행될 수 있습니다.
+          <strong className="text-[#321C4D]">안내:</strong> 최신 버전 v0.37.12(DB 36) 기준으로 정규 12주차·24주차 나이 분산 정산(연간 +2세), 중간 정비 1주(부상·피로 초기화 및 금요일 한정 FA), 비시즌 1주 압축 일정이 적용된 30주 구조(총 210일 고정 체계)로 운영됩니다. 구버전 세이브(31-32주)는 진행 중인 시즌을 완료한 뒤 다음 시즌부터 30주 구조로 자동 전환됩니다.
         </div>
       </section>
 
