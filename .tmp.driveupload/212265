@@ -1,0 +1,189 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","idols/potential","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","idols/potential","c"],{"children":["__PAGE__?{\"slug\":[\"idols\",\"potential\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","idols/potential","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:T1062,
+## 1. 잠재력(PA, Potential Ability)의 개념 및 정의
+
+IDOL Manager의 능력치 및 성장 지표는 다음과 같이 명확히 구분됩니다.
+
+- **CA (Current Ability)**: 현재 시점에서 선수가 보유한 8개 능력치의 산술평균입니다.
+- **개별 PA**: 8개 능력치(보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십) 각각이 성장하여 도달할 수 있는 **숨겨진 개별 상한선**입니다.
+- **전체 PA**: 8개 개별 PA의 산술평균입니다.
+- **잠재력 격차 (D)**: 전체 PA - CA로 계산되는 성장 여력 지표입니다. (평균값이므로 실수형 수치입니다.)
+
+### 핵심 시스템 원칙
+- **절대 비공개 원칙**: 플레이어 UI는 물론, AI 기획사의 의사결정 로직에서도 구체적인 수치형 PA나 개별 상한선은 직접 열람할 수 없습니다. 오직 코치의 서술형 평가 코멘트 등을 통해 성장 잠재력을 간접적으로 유추해야 합니다.
+- **개별 성장 상한**: 선수의 특정 능력치(예: 보컬)가 해당 선수의 보컬 개별 PA(예: 88)에 도달하면, 이후 아무리 훈련과 경기에서 맹활약하더라도 88을 초과하여 상승할 수 없습니다.
+- **시장가치 미반영**: 연봉 협상 기준액이나 드래프트 평가액은 오직 **현재 보이는 스탯(CA)**과 나이만을 기준으로 산출됩니다. 잠재력이 아무리 높은 원석이라도 현재 스탯이 낮다면 최저연봉 수준으로 계약할 수 있습니다.
+
+## 2. 생성 시 3대 현재 능력치 분포 유형
+
+새로운 인물이 생성될 때, 동일한 CA 평균이라도 선수의 **현재 능력치(CA)**가 분산되는 스타일이 3가지 유형으로 나뉩니다.
+
+| 유형 | 생성 확률 | 현재 능력치 분포 특징 |
+| :--- | :--- | :--- |
+| **특화형** | **50%** | 1-3개의 현재 능력치가 눈에 띄게 높고 나머지는 평균 수준입니다. (예: 보컬 85, 댄스 80, 지성 55) |
+| **균형형** | **30%** | 8개 현재 능력치가 고르게 분포되어 모난 곳이 없습니다. (예: 모든 스탯이 65-72 사이) |
+| **극단적 특화형** | **20%** | 1-2개 스탯이 90 이상으로 압도적이지만 다른 스탯이 매우 취약합니다. (예: 랩 95, 댄스 90, 외모 40) |
+
+> **⚠️ 주의: 현재 능력치 유형과 잠재력의 구분**  
+> 위 3대 유형은 어디까지나 인물 생성 시점의 **'현재 능력치 분포'**를 나타낼 뿐이며, 실제 숨겨진 개별 잠재력(PA)의 유형이나 상한선을 확정적으로 공개하는 것이 아닙니다. 예를 들어 현재 보컬이 높다고 해서 보컬 PA 상한이 무조건 높다고 단정할 수 없으며, 균형형 선수라도 특정 잠재력이 높게 숨겨져 있을 수 있습니다.
+
+## 3. 잠재력 격차(D)와 추가 급성장 공식
+
+현재 실력과 숨겨진 잠재력의 차이인 **잠재력 격차 D = 전체 PA - CA**가 클수록, 해당 선수는 매주 **토요일 경기 마감 후** 정규 성장 외에 **주당 2회의 독립적인 추가 성장 판정**을 받습니다.
+
+판정 성공 시, 아직 개별 잠재력 상한(개별 PA)에 도달하지 않은 능력치 중 하나를 균등 무작위로 선정하여 +1점을 부여합니다.
+
+| 잠재력 격차 범위 (D) | 판정 1회당 성공 확률 | 주간 기대 효과 |
+| :--- | :--- | :--- |
+| **D >= 30** (초대형 유망주) | **50%** | 매주 높은 확률로 최대 +2점 폭풍 성장 가능 |
+| **20 <= D < 30** (대형 유망주) | **40%** | 꾸준히 +1 - +2점 성장 기대 |
+| **10 < D < 20** (일반 유망주) | **25%** | 완만하고 안정적인 추가 성장 |
+| **0 < D <= 10** (잠재력 한계 임박) | **10%** | 상한에 가까워져 성장이 둔화됨 (※ D=10은 10% 구간) |
+| **D <= 0** (완성형 / 상한 도달) | **0% (성장 종료)** | 추가 성장 판정 미실시 |
+
+어린 나이에 잠재력이 높은 '원석'을 발굴하여 2군 훈련과 실전 기회를 부여하면, 매주 토요일 정산 시 최대 +2점씩의 폭풍 성장을 이뤄내어 수년 내에 리그를 대표하는 슈퍼스타로 발돋움할 수 있습니다.
+c:T1062,
+## 1. 잠재력(PA, Potential Ability)의 개념 및 정의
+
+IDOL Manager의 능력치 및 성장 지표는 다음과 같이 명확히 구분됩니다.
+
+- **CA (Current Ability)**: 현재 시점에서 선수가 보유한 8개 능력치의 산술평균입니다.
+- **개별 PA**: 8개 능력치(보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십) 각각이 성장하여 도달할 수 있는 **숨겨진 개별 상한선**입니다.
+- **전체 PA**: 8개 개별 PA의 산술평균입니다.
+- **잠재력 격차 (D)**: 전체 PA - CA로 계산되는 성장 여력 지표입니다. (평균값이므로 실수형 수치입니다.)
+
+### 핵심 시스템 원칙
+- **절대 비공개 원칙**: 플레이어 UI는 물론, AI 기획사의 의사결정 로직에서도 구체적인 수치형 PA나 개별 상한선은 직접 열람할 수 없습니다. 오직 코치의 서술형 평가 코멘트 등을 통해 성장 잠재력을 간접적으로 유추해야 합니다.
+- **개별 성장 상한**: 선수의 특정 능력치(예: 보컬)가 해당 선수의 보컬 개별 PA(예: 88)에 도달하면, 이후 아무리 훈련과 경기에서 맹활약하더라도 88을 초과하여 상승할 수 없습니다.
+- **시장가치 미반영**: 연봉 협상 기준액이나 드래프트 평가액은 오직 **현재 보이는 스탯(CA)**과 나이만을 기준으로 산출됩니다. 잠재력이 아무리 높은 원석이라도 현재 스탯이 낮다면 최저연봉 수준으로 계약할 수 있습니다.
+
+## 2. 생성 시 3대 현재 능력치 분포 유형
+
+새로운 인물이 생성될 때, 동일한 CA 평균이라도 선수의 **현재 능력치(CA)**가 분산되는 스타일이 3가지 유형으로 나뉩니다.
+
+| 유형 | 생성 확률 | 현재 능력치 분포 특징 |
+| :--- | :--- | :--- |
+| **특화형** | **50%** | 1-3개의 현재 능력치가 눈에 띄게 높고 나머지는 평균 수준입니다. (예: 보컬 85, 댄스 80, 지성 55) |
+| **균형형** | **30%** | 8개 현재 능력치가 고르게 분포되어 모난 곳이 없습니다. (예: 모든 스탯이 65-72 사이) |
+| **극단적 특화형** | **20%** | 1-2개 스탯이 90 이상으로 압도적이지만 다른 스탯이 매우 취약합니다. (예: 랩 95, 댄스 90, 외모 40) |
+
+> **⚠️ 주의: 현재 능력치 유형과 잠재력의 구분**  
+> 위 3대 유형은 어디까지나 인물 생성 시점의 **'현재 능력치 분포'**를 나타낼 뿐이며, 실제 숨겨진 개별 잠재력(PA)의 유형이나 상한선을 확정적으로 공개하는 것이 아닙니다. 예를 들어 현재 보컬이 높다고 해서 보컬 PA 상한이 무조건 높다고 단정할 수 없으며, 균형형 선수라도 특정 잠재력이 높게 숨겨져 있을 수 있습니다.
+
+## 3. 잠재력 격차(D)와 추가 급성장 공식
+
+현재 실력과 숨겨진 잠재력의 차이인 **잠재력 격차 D = 전체 PA - CA**가 클수록, 해당 선수는 매주 **토요일 경기 마감 후** 정규 성장 외에 **주당 2회의 독립적인 추가 성장 판정**을 받습니다.
+
+판정 성공 시, 아직 개별 잠재력 상한(개별 PA)에 도달하지 않은 능력치 중 하나를 균등 무작위로 선정하여 +1점을 부여합니다.
+
+| 잠재력 격차 범위 (D) | 판정 1회당 성공 확률 | 주간 기대 효과 |
+| :--- | :--- | :--- |
+| **D >= 30** (초대형 유망주) | **50%** | 매주 높은 확률로 최대 +2점 폭풍 성장 가능 |
+| **20 <= D < 30** (대형 유망주) | **40%** | 꾸준히 +1 - +2점 성장 기대 |
+| **10 < D < 20** (일반 유망주) | **25%** | 완만하고 안정적인 추가 성장 |
+| **0 < D <= 10** (잠재력 한계 임박) | **10%** | 상한에 가까워져 성장이 둔화됨 (※ D=10은 10% 구간) |
+| **D <= 0** (완성형 / 상한 도달) | **0% (성장 종료)** | 추가 성장 판정 미실시 |
+
+어린 나이에 잠재력이 높은 '원석'을 발굴하여 2군 훈련과 실전 기회를 부여하면, 매주 토요일 정산 시 최대 +2점씩의 폭풍 성장을 이뤄내어 수년 내에 리그를 대표하는 슈퍼스타로 발돋움할 수 있습니다.
+d:T1ea2,<h2 id="잠재력pa-potential-ability의-개념-및-정의" class="wiki-heading group relative scroll-mt-24"><a href="#잠재력pa-potential-ability의-개념-및-정의" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>잠재력(PA, Potential Ability)의 개념 및 정의</h2>
+<p>IDOL Manager의 능력치 및 성장 지표는 다음과 같이 명확히 구분됩니다.</p>
+<ul>
+<li><strong><a href="/wiki/idols/attributes" class="wiki-auto-link">CA</a> (Current Ability)</strong>: 현재 시점에서 선수가 보유한 8개 능력치의 산술평균입니다.</li>
+<li><strong>개별 PA</strong>: 8개 능력치(보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십) 각각이 성장하여 도달할 수 있는 <strong>숨겨진 개별 상한선</strong>입니다.</li>
+<li><strong>전체 PA</strong>: 8개 개별 PA의 산술평균입니다.</li>
+<li><strong>잠재력 격차 (D)</strong>: 전체 PA - CA로 계산되는 성장 여력 지표입니다. (평균값이므로 실수형 수치입니다.)</li>
+</ul>
+<h3 id="핵심-시스템-원칙" class="wiki-heading group relative scroll-mt-24"><a href="#핵심-시스템-원칙" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.1.</span>핵심 시스템 원칙</h3>
+<ul>
+<li><strong>절대 비공개 원칙</strong>: 플레이어 UI는 물론, AI 기획사의 의사결정 로직에서도 구체적인 수치형 PA나 개별 상한선은 직접 열람할 수 없습니다. 오직 코치의 서술형 평가 코멘트 등을 통해 성장 잠재력을 간접적으로 유추해야 합니다.</li>
+<li><strong>개별 성장 상한</strong>: 선수의 특정 능력치(예: 보컬)가 해당 선수의 보컬 개별 PA(예: 88)에 도달하면, 이후 아무리 훈련과 경기에서 맹활약하더라도 88을 초과하여 상승할 수 없습니다.</li>
+<li><strong>시장가치 미반영</strong>: 연봉 협상 기준액이나 드래프트 평가액은 오직 **현재 보이는 스탯(<a href="/wiki/idols/attributes" class="wiki-auto-link">CA</a>)**과 나이만을 기준으로 산출됩니다. 잠재력이 아무리 높은 원석이라도 현재 스탯이 낮다면 최저연봉 수준으로 계약할 수 있습니다.</li>
+</ul>
+<h2 id="생성-시-3대-현재-능력치-분포-유형" class="wiki-heading group relative scroll-mt-24"><a href="#생성-시-3대-현재-능력치-분포-유형" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>생성 시 3대 현재 능력치 분포 유형</h2>
+<p>새로운 인물이 생성될 때, 동일한 CA 평균이라도 선수의 **현재 능력치(CA)**가 분산되는 스타일이 3가지 유형으로 나뉩니다.</p>
+<div class="wiki-table-container overflow-x-auto my-6 rounded-lg border border-wiki-border bg-white shadow-xs"><table class="wiki-table min-w-full divide-y divide-wiki-border text-sm">
+<thead>
+<tr>
+<th align="left">유형</th>
+<th align="left">생성 확률</th>
+<th align="left">현재 능력치 분포 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>특화형</strong></td>
+<td align="left"><strong>50%</strong></td>
+<td align="left">1-3개의 현재 능력치가 눈에 띄게 높고 나머지는 평균 수준입니다. (예: 보컬 85, 댄스 80, 지성 55)</td>
+</tr>
+<tr>
+<td align="left"><strong>균형형</strong></td>
+<td align="left"><strong>30%</strong></td>
+<td align="left">8개 현재 능력치가 고르게 분포되어 모난 곳이 없습니다. (예: 모든 스탯이 65-72 사이)</td>
+</tr>
+<tr>
+<td align="left"><strong>극단적 특화형</strong></td>
+<td align="left"><strong>20%</strong></td>
+<td align="left">1-2개 스탯이 90 이상으로 압도적이지만 다른 스탯이 매우 취약합니다. (예: 랩 95, 댄스 90, 외모 40)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="wiki-quote border-l-4 border-brand-500 bg-brand-50/40 px-4 py-3 rounded-r-md my-4 italic text-wiki-text">
+<p><strong>⚠️ 주의: 현재 능력치 유형과 잠재력의 구분</strong><br>
+위 3대 유형은 어디까지나 인물 생성 시점의 **'현재 능력치 분포'**를 나타낼 뿐이며, 실제 숨겨진 개별 잠재력(PA)의 유형이나 상한선을 확정적으로 공개하는 것이 아닙니다. 예를 들어 현재 보컬이 높다고 해서 보컬 PA 상한이 무조건 높다고 단정할 수 없으며, 균형형 선수라도 특정 잠재력이 높게 숨겨져 있을 수 있습니다.</p>
+</blockquote>
+<h2 id="잠재력-격차d와-추가-급성장-공식" class="wiki-heading group relative scroll-mt-24"><a href="#잠재력-격차d와-추가-급성장-공식" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>잠재력 격차(D)와 추가 급성장 공식</h2>
+<p>현재 실력과 숨겨진 잠재력의 차이인 <strong>잠재력 격차 D = 전체 PA - CA</strong>가 클수록, 해당 선수는 매주 <strong>토요일 경기 마감 후</strong> 정규 성장 외에 <strong>주당 2회의 독립적인 <a href="/wiki/idols/growth-aging" class="wiki-auto-link">추가 성장</a> 판정</strong>을 받습니다.</p>
+<p>판정 성공 시, 아직 개별 잠재력 상한(개별 PA)에 도달하지 않은 능력치 중 하나를 균등 무작위로 선정하여 +1점을 부여합니다.</p>
+<div class="wiki-table-container overflow-x-auto my-6 rounded-lg border border-wiki-border bg-white shadow-xs"><table class="wiki-table min-w-full divide-y divide-wiki-border text-sm">
+<thead>
+<tr>
+<th align="left">잠재력 격차 범위 (D)</th>
+<th align="left">판정 1회당 성공 확률</th>
+<th align="left">주간 기대 효과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>D >= 30</strong> (초대형 유망주)</td>
+<td align="left"><strong>50%</strong></td>
+<td align="left">매주 높은 확률로 최대 +2점 폭풍 성장 가능</td>
+</tr>
+<tr>
+<td align="left"><strong>20 &#x3C;= D &#x3C; 30</strong> (대형 유망주)</td>
+<td align="left"><strong>40%</strong></td>
+<td align="left">꾸준히 +1 - +2점 성장 기대</td>
+</tr>
+<tr>
+<td align="left"><strong>10 &#x3C; D &#x3C; 20</strong> (일반 유망주)</td>
+<td align="left"><strong>25%</strong></td>
+<td align="left">완만하고 안정적인 <a href="/wiki/idols/growth-aging" class="wiki-auto-link">추가 성장</a></td>
+</tr>
+<tr>
+<td align="left"><strong>0 &#x3C; D &#x3C;= 10</strong> (잠재력 한계 임박)</td>
+<td align="left"><strong>10%</strong></td>
+<td align="left">상한에 가까워져 성장이 둔화됨 (※ D=10은 10% 구간)</td>
+</tr>
+<tr>
+<td align="left"><strong>D &#x3C;= 0</strong> (완성형 / 상한 도달)</td>
+<td align="left"><strong>0% (성장 종료)</strong></td>
+<td align="left">추가 성장 판정 미실시</td>
+</tr>
+</tbody>
+</table></div>
+<p>어린 나이에 잠재력이 높은 '원석'을 발굴하여 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 훈련과 실전 기회를 부여하면, 매주 토요일 정산 시 최대 +2점씩의 폭풍 성장을 이뤄내어 수년 내에 리그를 대표하는 슈퍼스타로 발돋움할 수 있습니다.</p>
+10:{"id":"잠재력pa-potential-ability의-개념-및-정의","text":"잠재력(PA, Potential Ability)의 개념 및 정의","level":2,"number":"1."}
+11:{"id":"핵심-시스템-원칙","text":"핵심 시스템 원칙","level":3,"number":"1.1."}
+12:{"id":"생성-시-3대-현재-능력치-분포-유형","text":"생성 시 3대 현재 능력치 분포 유형","level":2,"number":"2."}
+13:{"id":"잠재력-격차d와-추가-급성장-공식","text":"잠재력 격차(D)와 추가 급성장 공식","level":2,"number":"3."}
+f:["$10","$11","$12","$13"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-idols","className":"text-[#553C9A] hover:underline font-medium","children":"아이돌 시스템"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-10-27"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"아이돌 시스템"}],false]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"숨겨진 잠재력 (PA) 및 성장 유형"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","잠재력",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","잠재력"]}],["$","span","PA",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","PA"]}],["$","span","특화형",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","특화형"]}],["$","span","균형형",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","균형형"]}],["$","span","유망주",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","유망주"]}],["$","span","비공개",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","비공개"]}]]]}]]}],["$","$La",null,{"doc":{"title":"숨겨진 잠재력 (PA) 및 성장 유형","description":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리","category":"아이돌 시스템","categoryId":"idols","tags":["잠재력","PA","특화형","균형형","유망주","비공개"],"updatedAt":"2026-10-27","status":"confirmed","infobox":{"PA 성격":"100% 비공개 숨겨진 데이터","PA 정의":"8개 스탯별 개별 성장 상한선","특화형 비율":"50% (특정 1-2개 능력치 돌출)","균형형 비율":"30% (전 능력치 고른 분포)","극단적 특화형":"20% (극소수 스탯 초강세, 나머지 취약)","시장가치 반영":"절대 미반영 (오직 현재 스탯만 반영)"},"related":["idols/attributes","idols/growth-aging","idols/coach-evaluation"],"slug":"idols/potential","path":"/wiki/idols/potential","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"잠재력pa-potential-ability의-개념-및-정의","text":"잠재력(PA, Potential Ability)의 개념 및 정의","level":2,"number":"1."},{"id":"핵심-시스템-원칙","text":"핵심 시스템 원칙","level":3,"number":"1.1."},{"id":"생성-시-3대-현재-능력치-분포-유형","text":"생성 시 3대 현재 능력치 분포 유형","level":2,"number":"2."},{"id":"잠재력-격차d와-추가-급성장-공식","text":"잠재력 격차(D)와 추가 급성장 공식","level":2,"number":"3."}],"backlinks":[{"slug":"beginner/step-03-founding-draft","title":"03. 최초 창단 드래프트","category":"처음 시작하기","excerpt":"창단 첫날 월요일에 열리는 16라운드 스네이크 드래프트의 진행 방식과 초보자를 위한 현명한 선수 지명 전략"},{"slug":"beginner/step-04-negotiation","title":"04. 지명 선수 계약 협상","category":"처음 시작하기","excerpt":"창단 화요일에 진행되는 상위 1-3라운드 지명자와의 1:1 연봉 계약 협상 요령과 하위 라운드 자동 계약 규칙"},{"slug":"beginner/step-07-weekly-routine","title":"07. 매주 무엇을 해야 하나?","category":"처음 시작하기","excerpt":"월요일 시장 및 선수단 점검부터 화요일 휴식, 수-일요일 5연전 경기까지 이어지는 실제 게임의 한 주간 플레이 사이클"},{"slug":"beginner/step-08-attributes-and-growth","title":"08. 아이돌 능력치와 선수 육성","category":"처음 시작하기","excerpt":"공식 8대 능력치, 현재 실력(CA)과 잠재력(PA)의 정의, 건강 상한 90 및 주간 성장과 피로·부상·노화 관리 규칙"},{"slug":"draft/annual-draft","title":"매년 비시즌 통합 3라운드 드래프트","category":"계약 및 영입","excerpt":"비시즌 수요일에 진행되는 전 시즌 성적 역순 스네이크 드래프트, 5개 정수 추정 범위 및 턴당 즉시 계약 규칙"},{"slug":"draft/contracts","title":"시장연봉 산정 및 계약 협상 공식","category":"계약 및 영입","excerpt":"현재 실력(CA)과 최고 스탯 기준 시장연봉 산출 clamp 공식 및 제안 수락 확률 곡선"},{"slug":"draft/founding-draft","title":"최초 창단 16라운드 드래프트","category":"계약 및 영입","excerpt":"게임 시작 시 200명의 후보 중 160명을 선발하는 16라운드 스네이크 드래프트"},{"slug":"draft/new-idols","title":"신규 인물 70명 유입 및 특별 유망주","category":"계약 및 영입","excerpt":"매년 비시즌 1주차 공개되는 신규 70명 풀과 숨겨진 특별 유망주 2명 추첨 메커니즘"},{"slug":"draft/trade","title":"선수 맞교환 트레이드 시스템","category":"계약 및 영입","excerpt":"프로 대 프로 기본 교환, 연습생 최대 3명 및 현금 보상 추가, AI 트레이드 평가 가중치"},{"slug":"draft/trainee-recruitment","title":"월요일 연습생 자유계약 신청 및 동시 추첨","category":"계약 및 영입","excerpt":"매주 월요일 최대 2명 신청, 1/N 균등 무작위 추첨 및 연봉 0원 규칙"},{"slug":"faq/frequently-asked","title":"자주 묻는 질문 (FAQ)","category":"FAQ 및 개발 현황","excerpt":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드"},{"slug":"idols/attributes","title":"8대 능력치 및 CA 산정","category":"아이돌 시스템","excerpt":"보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십의 역할과 현재 실력(CA) 산정 공식"},{"slug":"idols/coach-evaluation","title":"코치 시스템 및 정성적 평가","category":"아이돌 시스템","excerpt":"1군·2군·연습생 전담 코치 3인의 역할과 서술형 잠재력 힌트 제공 원칙"},{"slug":"idols/growth-aging","title":"주간 성장 및 노화 시스템","category":"아이돌 시스템","excerpt":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"},{"slug":"idols/health","title":"건강 상한 90 및 나이 증가 시 감소 규칙","category":"아이돌 시스템","excerpt":"최신 DB 15 확정 규칙인 건강 최대 상한 90, 비시즌 1세 증가 시 건강 1 감소 및 부상 확률 공식"},{"slug":"introduction/features","title":"핵심 게임 특징","category":"게임 소개","excerpt":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개"},{"slug":"introduction/new-game","title":"새 게임 시작","category":"게임 소개","excerpt":"새로운 세이브 생성, 기획사 선택, 초기 인물 생성 및 2슬롯 관리 가이드"},{"slug":"introduction/overview","title":"게임 소개 및 개요","category":"게임 소개","excerpt":"Windows PC용 아이돌 기획사 경영 시뮬레이션 게임 IDOL Manager의 기본 개요와 기획 의도"},{"slug":"management/ai-operations","title":"AI 기획사 운영 정책 및 성향","category":"기획사 경영","excerpt":"안정형·균형형·공격형 성향, 비공개 PA 조회 금지 및 공정한 알고리즘 의사결정"},{"slug":"season/weekly-schedule","title":"주간 요일별 일정","category":"게임 진행 및 일정","excerpt":"정규 시즌 7일 주기의 요일별 활동, 시장 운영, 경기일 및 정산 규칙"}]}}],["$","section",null,{"className":"mt-10 pt-5 border-t border-[#DDD8E6]","children":[["$","div",null,{"className":"flex items-center gap-1.5 font-bold text-xs sm:text-sm text-[#1F192C] mb-3","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4 text-[#58307E]","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"관련 문서"}]]}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs","children":[["$","$L7","idols/growth-aging",{"href":"/wiki/idols/growth-aging","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"주간 성장 및 노화 시스템"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"}]]}],["$","$L7","idols/coach-evaluation",{"href":"/wiki/idols/coach-evaluation","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"코치 시스템 및 정성적 평가"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"1군·2군·연습생 전담 코치 3인의 역할과 서술형 잠재력 힌트 제공 원칙"}]]}],["$","$L7","idols/attributes",{"href":"/wiki/idols/attributes","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"8대 능력치 및 CA 산정"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십의 역할과 현재 실력(CA) 산정 공식"}]]}]]}]]}],["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","$L7",null,{"href":"/wiki/idols/squad-tiers","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left w-4 h-4 flex-shrink-0","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}],["$","div",null,{"className":"text-left truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"이전 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"선수단 신분 체계 (1군·2군·연습생)"}]]}]]}],["$","$L7",null,{"href":"/wiki/idols/growth-aging","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%] ml-auto","children":[["$","div",null,{"className":"text-right truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"다음 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"주간 성장 및 노화 시스템"}]]}],["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-right w-4 h-4 flex-shrink-0","children":[["$","path","mthhwq",{"d":"m9 18 6-6-6-6"}],"$undefined"]}]]}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"숨겨진 잠재력 (PA) 및 성장 유형 — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"숨겨진 잠재력 (PA) 및 성장 유형 — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"숨겨진 잠재력 (PA) 및 성장 유형 — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리"}]]
+1:null

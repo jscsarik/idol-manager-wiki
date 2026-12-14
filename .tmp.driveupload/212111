@@ -1,0 +1,120 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","faq/frequently-asked","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","faq/frequently-asked","c"],{"children":["__PAGE__?{\"slug\":[\"faq\",\"frequently-asked\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","faq/frequently-asked","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:Tcd5,
+## Q1. '하루 진행' 버튼을 눌렀는데 날짜가 넘어가지 않아요!
+
+IDOL Manager는 **경기가 누락되거나 필수 선수단 구성이 미완료된 상태로 날짜가 넘어가는 것을 엄격하게 차단**합니다. 다음 3가지를 확인하세요:
+
+1. **개막 주간인 정규 1주차 월요일인 경우**: 1군 선수 5명을 정확히 선택하여 [1군 5명 확정]을 누르고, 1군 리더와 2군 리더를 모두 저장했는지 확인하세요.
+2. **오늘 미처리 경기가 있는 경우**: 오늘 열리는 정규 경기 또는 특별전 중 아직 치르지 않은 경기가 남아 있는지 확인하세요. [AI 경기 빠른 진행]으로 타 기획사 경기를 모두 마치고 본인 경기를 완료해야 날짜가 진행됩니다.
+3. **신청 마감 확인**: 연습생 신청일인 경우 마감 확인 팝업창에서 [승인]을 눌러야 날짜가 넘어갑니다.
+
+---
+
+## Q2. 에이스 선수가 부상을 당했는데 2군 선수를 대신 출전시킬 수 없나요?
+
+**불가능합니다.**
+IDOL Manager는 2군 선수의 당일 긴급 대체 출전을 규칙상 금지하고 있습니다. 5명 출전 무대에서 1명이 부상이라면 남은 4명으로 4 대 5 핸디캡 경기를 치러야 합니다. 부상 관리에 실패한 대가를 경기 결과로 치르게 하는 하드코어한 설계이므로, 평소 월요일에 에이스 선수들을 2군으로 내려 충분한 휴식을 주어야 합니다.
+
+---
+
+## Q3. 연속 출전 피로와 부상 위험 배수는 어떻게 다른가요?
+
+- **연속 출전 피로**: **경기에 연속으로 출전한 날짜(일수)**에 비례하여 발생합니다. 3일 연속 출전 시 -10%, 4일째 -20% 등 경기 중 일시적으로 스탯이 깎이며, 단 하루만 경기를 쉬어도 0으로 즉시 초기화됩니다.
+- **부상 위험 배수**: 출전 여부와 무관하게 **선수가 1군 명단에 연속으로 등록된 주차(주수)**에 따라 폭증합니다. 3주 연속 1군 잔류 시 10배, 4주째 20배, 5주째 30배로 부상 확률이 치솟습니다. 이를 초기화하려면 선수를 2군으로 내려 **1-2주간 완전 휴식**을 취하게 해야 합니다.
+
+---
+
+## Q4. 연습생은 언제 프로로 데뷔시킬 수 있나요?
+
+1. **나이 조건**: 선수의 가상 나이가 **만 17세 이상**이어야 합니다.
+2. **자리 조건**: 기획사의 프로 총원(1군 5명 + 2군 최대 11명)이 16명 미만이어야 합니다.
+3. **진행 시기**: 원칙적으로 **비시즌 화요일 또는 목-일요일, 중간 정비 주간**에 1시즌 연봉 3,000만 원(2시즌 3,400만 원) 조건으로 협상하여 2군으로 데뷔시킵니다. (단, 시즌 중 방출이나 트레이드로 프로 자리가 빈 경우 월요일에 긴급 데뷔 가능)
+
+---
+
+## Q5. 선수의 숨겨진 잠재력(PA)은 어디서 보나요?
+
+**어디에서도 숫자로 볼 수 없습니다.**
+플레이어 UI와 AI 모두 PA 숫자를 직접 열람할 수 없도록 차단되어 있습니다. 대신 3명의 코치가 남기는 정성적인 서술 코멘트(*"보컬 방면 성장 가능성이 돋보입니다"*)와 매주 토요일 추가 성장 발생 추이를 통해 선수의 잠재력을 유추해야 합니다.
+c:Tcd5,
+## Q1. '하루 진행' 버튼을 눌렀는데 날짜가 넘어가지 않아요!
+
+IDOL Manager는 **경기가 누락되거나 필수 선수단 구성이 미완료된 상태로 날짜가 넘어가는 것을 엄격하게 차단**합니다. 다음 3가지를 확인하세요:
+
+1. **개막 주간인 정규 1주차 월요일인 경우**: 1군 선수 5명을 정확히 선택하여 [1군 5명 확정]을 누르고, 1군 리더와 2군 리더를 모두 저장했는지 확인하세요.
+2. **오늘 미처리 경기가 있는 경우**: 오늘 열리는 정규 경기 또는 특별전 중 아직 치르지 않은 경기가 남아 있는지 확인하세요. [AI 경기 빠른 진행]으로 타 기획사 경기를 모두 마치고 본인 경기를 완료해야 날짜가 진행됩니다.
+3. **신청 마감 확인**: 연습생 신청일인 경우 마감 확인 팝업창에서 [승인]을 눌러야 날짜가 넘어갑니다.
+
+---
+
+## Q2. 에이스 선수가 부상을 당했는데 2군 선수를 대신 출전시킬 수 없나요?
+
+**불가능합니다.**
+IDOL Manager는 2군 선수의 당일 긴급 대체 출전을 규칙상 금지하고 있습니다. 5명 출전 무대에서 1명이 부상이라면 남은 4명으로 4 대 5 핸디캡 경기를 치러야 합니다. 부상 관리에 실패한 대가를 경기 결과로 치르게 하는 하드코어한 설계이므로, 평소 월요일에 에이스 선수들을 2군으로 내려 충분한 휴식을 주어야 합니다.
+
+---
+
+## Q3. 연속 출전 피로와 부상 위험 배수는 어떻게 다른가요?
+
+- **연속 출전 피로**: **경기에 연속으로 출전한 날짜(일수)**에 비례하여 발생합니다. 3일 연속 출전 시 -10%, 4일째 -20% 등 경기 중 일시적으로 스탯이 깎이며, 단 하루만 경기를 쉬어도 0으로 즉시 초기화됩니다.
+- **부상 위험 배수**: 출전 여부와 무관하게 **선수가 1군 명단에 연속으로 등록된 주차(주수)**에 따라 폭증합니다. 3주 연속 1군 잔류 시 10배, 4주째 20배, 5주째 30배로 부상 확률이 치솟습니다. 이를 초기화하려면 선수를 2군으로 내려 **1-2주간 완전 휴식**을 취하게 해야 합니다.
+
+---
+
+## Q4. 연습생은 언제 프로로 데뷔시킬 수 있나요?
+
+1. **나이 조건**: 선수의 가상 나이가 **만 17세 이상**이어야 합니다.
+2. **자리 조건**: 기획사의 프로 총원(1군 5명 + 2군 최대 11명)이 16명 미만이어야 합니다.
+3. **진행 시기**: 원칙적으로 **비시즌 화요일 또는 목-일요일, 중간 정비 주간**에 1시즌 연봉 3,000만 원(2시즌 3,400만 원) 조건으로 협상하여 2군으로 데뷔시킵니다. (단, 시즌 중 방출이나 트레이드로 프로 자리가 빈 경우 월요일에 긴급 데뷔 가능)
+
+---
+
+## Q5. 선수의 숨겨진 잠재력(PA)은 어디서 보나요?
+
+**어디에서도 숫자로 볼 수 없습니다.**
+플레이어 UI와 AI 모두 PA 숫자를 직접 열람할 수 없도록 차단되어 있습니다. 대신 3명의 코치가 남기는 정성적인 서술 코멘트(*"보컬 방면 성장 가능성이 돋보입니다"*)와 매주 토요일 추가 성장 발생 추이를 통해 선수의 잠재력을 유추해야 합니다.
+d:T1a74,<h2 id="q1-하루-진행-버튼을-눌렀는데-날짜가-넘어가지-않아요" class="wiki-heading group relative scroll-mt-24"><a href="#q1-하루-진행-버튼을-눌렀는데-날짜가-넘어가지-않아요" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>Q1. '하루 진행' 버튼을 눌렀는데 날짜가 넘어가지 않아요!</h2>
+<p>IDOL Manager는 <strong>경기가 누락되거나 필수 선수단 구성이 미완료된 상태로 날짜가 넘어가는 것을 엄격하게 차단</strong>합니다. 다음 3가지를 확인하세요:</p>
+<ol>
+<li><strong>개막 주간인 정규 1주차 월요일인 경우</strong>: <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> 선수 5명을 정확히 선택하여 [<a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> 5명 확정]을 누르고, 1군 리더와 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 리더를 모두 저장했는지 확인하세요.</li>
+<li><strong>오늘 미처리 경기가 있는 경우</strong>: 오늘 열리는 정규 경기 또는 <a href="/wiki/matches/special-matches" class="wiki-auto-link">특별전</a> 중 아직 치르지 않은 경기가 남아 있는지 확인하세요. [AI 경기 빠른 진행]으로 타 <a href="/wiki/management/agencies" class="wiki-auto-link">기획사</a> 경기를 모두 마치고 본인 경기를 완료해야 날짜가 진행됩니다.</li>
+<li><strong>신청 마감 확인</strong>: <a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생</a> 신청일인 경우 마감 확인 팝업창에서 [승인]을 눌러야 날짜가 넘어갑니다.</li>
+</ol>
+<hr>
+<h2 id="q2-에이스-선수가-부상을-당했는데-2군-선수를-대신-출전시킬-수-없나요" class="wiki-heading group relative scroll-mt-24"><a href="#q2-에이스-선수가-부상을-당했는데-2군-선수를-대신-출전시킬-수-없나요" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>Q2. 에이스 선수가 부상을 당했는데 2군 선수를 대신 출전시킬 수 없나요?</h2>
+<p><strong>불가능합니다.</strong>
+IDOL Manager는 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 선수의 당일 긴급 대체 출전을 규칙상 금지하고 있습니다. 5명 출전 무대에서 1명이 부상이라면 남은 4명으로 4 대 5 핸디캡 경기를 치러야 합니다. <a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">부상</a> 관리에 실패한 대가를 경기 결과로 치르게 하는 하드코어한 설계이므로, 평소 월요일에 에이스 선수들을 2군으로 내려 충분한 휴식을 주어야 합니다.</p>
+<hr>
+<h2 id="q3-연속-출전-피로와-부상-위험-배수는-어떻게-다른가요" class="wiki-heading group relative scroll-mt-24"><a href="#q3-연속-출전-피로와-부상-위험-배수는-어떻게-다른가요" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>Q3. 연속 출전 피로와 부상 위험 배수는 어떻게 다른가요?</h2>
+<ul>
+<li><strong><a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">연속 출전 피로</a></strong>: **경기에 연속으로 출전한 날짜(일수)**에 비례하여 발생합니다. 3일 연속 출전 시 -10%, 4일째 -20% 등 경기 중 일시적으로 스탯이 깎이며, 단 하루만 경기를 쉬어도 0으로 즉시 초기화됩니다.</li>
+<li><strong><a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">부상 위험 배수</a></strong>: 출전 여부와 무관하게 **선수가 1군 명단에 연속으로 등록된 주차(주수)**에 따라 폭증합니다. 3주 연속 1군 잔류 시 10배, 4주째 20배, 5주째 30배로 <a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">부상</a> 확률이 치솟습니다. 이를 초기화하려면 선수를 2군으로 내려 <strong>1-2주간 완전 휴식</strong>을 취하게 해야 합니다.</li>
+</ul>
+<hr>
+<h2 id="q4-연습생은-언제-프로로-데뷔시킬-수-있나요" class="wiki-heading group relative scroll-mt-24"><a href="#q4-연습생은-언제-프로로-데뷔시킬-수-있나요" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">4.</span>Q4. 연습생은 언제 프로로 데뷔시킬 수 있나요?</h2>
+<ol>
+<li><strong>나이 조건</strong>: 선수의 가상 나이가 <strong>만 17세 이상</strong>이어야 합니다.</li>
+<li><strong>자리 조건</strong>: 기획사의 프로 총원(1군 5명 + 2군 최대 11명)이 16명 미만이어야 합니다.</li>
+<li><strong>진행 시기</strong>: 원칙적으로 <strong><a href="/wiki/season/offseason" class="wiki-auto-link">비시즌</a> 화요일 또는 목-일요일, 중간 정비 주간</strong>에 1시즌 연봉 3,000만 원(2시즌 3,400만 원) 조건으로 협상하여 2군으로 데뷔시킵니다. (단, 시즌 중 방출이나 트레이드로 프로 자리가 빈 경우 월요일에 긴급 데뷔 가능)</li>
+</ol>
+<hr>
+<h2 id="q5-선수의-숨겨진-잠재력pa은-어디서-보나요" class="wiki-heading group relative scroll-mt-24"><a href="#q5-선수의-숨겨진-잠재력pa은-어디서-보나요" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">5.</span>Q5. 선수의 숨겨진 잠재력(PA)은 어디서 보나요?</h2>
+<p><strong>어디에서도 숫자로 볼 수 없습니다.</strong>
+플레이어 UI와 AI 모두 <a href="/wiki/idols/potential" class="wiki-auto-link">PA</a> 숫자를 직접 열람할 수 없도록 차단되어 있습니다. 대신 3명의 코치가 남기는 정성적인 서술 코멘트(<em>"보컬 방면 성장 가능성이 돋보입니다"</em>)와 매주 토요일 <a href="/wiki/idols/growth-aging" class="wiki-auto-link">추가 성장</a> 발생 추이를 통해 선수의 잠재력을 유추해야 합니다.</p>
+10:{"id":"q1-하루-진행-버튼을-눌렀는데-날짜가-넘어가지-않아요","text":"Q1. '하루 진행' 버튼을 눌렀는데 날짜가 넘어가지 않아요!","level":2,"number":"1."}
+11:{"id":"q2-에이스-선수가-부상을-당했는데-2군-선수를-대신-출전시킬-수-없나요","text":"Q2. 에이스 선수가 부상을 당했는데 2군 선수를 대신 출전시킬 수 없나요?","level":2,"number":"2."}
+12:{"id":"q3-연속-출전-피로와-부상-위험-배수는-어떻게-다른가요","text":"Q3. 연속 출전 피로와 부상 위험 배수는 어떻게 다른가요?","level":2,"number":"3."}
+13:{"id":"q4-연습생은-언제-프로로-데뷔시킬-수-있나요","text":"Q4. 연습생은 언제 프로로 데뷔시킬 수 있나요?","level":2,"number":"4."}
+14:{"id":"q5-선수의-숨겨진-잠재력pa은-어디서-보나요","text":"Q5. 선수의 숨겨진 잠재력(PA)은 어디서 보나요?","level":2,"number":"5."}
+f:["$10","$11","$12","$13","$14"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-faq","className":"text-[#553C9A] hover:underline font-medium","children":"FAQ 및 개발 현황"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-10-27"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"FAQ 및 개발 현황"}],false]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"자주 묻는 질문 (FAQ)"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","FAQ",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","FAQ"]}],["$","span","질문",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","질문"]}],["$","span","가이드",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","가이드"]}],["$","span","팁",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","팁"]}],["$","span","해결법",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","해결법"]}]]]}]]}],["$","$La",null,{"doc":{"title":"자주 묻는 질문 (FAQ)","description":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드","category":"FAQ 및 개발 현황","categoryId":"faq","tags":["FAQ","질문","가이드","팁","해결법"],"updatedAt":"2026-10-27","status":"confirmed","infobox":{"대상":"모든 신임 기획사 대표","주요 주제":"날짜 진행, 로스터 교체, 부상 관리, 연습생 데뷔"},"related":["faq/known-issues","idols/fatigue-injury","idols/squad-tiers"],"slug":"faq/frequently-asked","path":"/wiki/faq/frequently-asked","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"q1-하루-진행-버튼을-눌렀는데-날짜가-넘어가지-않아요","text":"Q1. '하루 진행' 버튼을 눌렀는데 날짜가 넘어가지 않아요!","level":2,"number":"1."},{"id":"q2-에이스-선수가-부상을-당했는데-2군-선수를-대신-출전시킬-수-없나요","text":"Q2. 에이스 선수가 부상을 당했는데 2군 선수를 대신 출전시킬 수 없나요?","level":2,"number":"2."},{"id":"q3-연속-출전-피로와-부상-위험-배수는-어떻게-다른가요","text":"Q3. 연속 출전 피로와 부상 위험 배수는 어떻게 다른가요?","level":2,"number":"3."},{"id":"q4-연습생은-언제-프로로-데뷔시킬-수-있나요","text":"Q4. 연습생은 언제 프로로 데뷔시킬 수 있나요?","level":2,"number":"4."},{"id":"q5-선수의-숨겨진-잠재력pa은-어디서-보나요","text":"Q5. 선수의 숨겨진 잠재력(PA)은 어디서 보나요?","level":2,"number":"5."}],"backlinks":[]}}],["$","section",null,{"className":"mt-10 pt-5 border-t border-[#DDD8E6]","children":[["$","div",null,{"className":"flex items-center gap-1.5 font-bold text-xs sm:text-sm text-[#1F192C] mb-3","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4 text-[#58307E]","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"관련 문서"}]]}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs","children":[["$","$L7","faq/known-issues",{"href":"/wiki/faq/known-issues","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"알려진 문제 및 세이브 복구 안내"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"초기 편성 교착 복구 버튼 사용법, BGM 무음 점검, UI 레이아웃 초기화 및 DB 스키마 마이그레이션 안내"}]]}],["$","$L7","idols/squad-tiers",{"href":"/wiki/idols/squad-tiers","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"선수단 신분 체계 (1군·2군·연습생)"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"1군 5명, 2군 최대 11명, 프로 총원 최대 16명 및 인원 제한 없는 연습생 신분 규칙"}]]}],["$","$L7","idols/fatigue-injury",{"href":"/wiki/idols/fatigue-injury","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"피로 및 부상 위험 관리"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"3일 연속 출전 피로 페널티, 1군 연속 등록 위험 배수 및 2군 휴식 초기화 원칙"}]]}]]}]]}],["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","$L7",null,{"href":"/wiki/faq/known-issues","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left w-4 h-4 flex-shrink-0","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}],["$","div",null,{"className":"text-left truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"이전 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"알려진 문제 및 세이브 복구 안내"}]]}]]}],["$","div",null,{}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"자주 묻는 질문 (FAQ) — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"자주 묻는 질문 (FAQ) — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"자주 묻는 질문 (FAQ) — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드"}]]
+1:null

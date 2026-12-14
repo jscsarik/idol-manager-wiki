@@ -1,0 +1,139 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","introduction/features","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","introduction/features","c"],{"children":["__PAGE__?{\"slug\":[\"introduction\",\"features\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","introduction/features","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:Te72,
+## 1. 정밀한 스탯과 잠재력(PA) 시스템
+
+IDOL Manager의 모든 선수는 **8개의 가시적 능력치**와 보이지 않는 **숨겨진 잠재력(PA)**을 가집니다.
+
+- **8대 가시 능력치**: 보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십 (각각 0-100 범위)
+- **현재 기량(CA)**: 8대 스탯의 평균치로, 경기 판정 주사위의 기준이 됩니다.
+- **잠재 능력(PA)**: 선수가 성장할 수 있는 이론적 상한선으로, 스카우트 리포트나 코치진의 평가를 통해서만 대략적인 범위를 추정할 수 있습니다.
+- **성장과 노화**: 매주 토요일 주간 정산 시 훈련을 통해 성장하며, 전성기(20대 초중반)를 지나면 능력치 하락(노화)이 점진적으로 시작됩니다.
+
+---
+
+## 2. 5인 무대 연출과 결정론적 경기 판정 엔진
+
+- **윗줄 3명, 아랫줄 2명의 다이아몬드 무대 배치**: 5인 출전 시 무대 중앙 대형 VS를 축으로 양 팀의 선수 카드가 입체적으로 배치되어 박진감 넘치는 대결을 선사합니다.
+- **60틱(Tick) 정밀 시뮬레이션**: 출전한 선수당 60회(주요 판정 30회 + 보조 판정 30회)의 판정을 거쳐 총 성공 점수로 승패를 가립니다.
+- **결정론적 스킵 동기화**: [경기 시작] 즉시 모든 주사위 결과가 DB에 안전하게 확정 저장되므로, 30초 동안 끝까지 흥미진진하게 관전하든 즉시 [스킵]하든 결과와 기록은 단 1의 오차도 없이 100% 동일합니다.
+- 상세한 원리는 [정규 경기 판정 엔진](matches/engine) 문서를 참고하세요.
+
+---
+
+## 3. UI 도킹 패널 및 900×1600 스마트폰 세로형 모드
+
+- **자유로운 화면 분할 도킹**: 선수단 명단, 일정표, 경기 무대, 판정 기록표의 경계선을 드래그하여 비율을 조절하고, 패널을 탭으로 결합하거나 창 분리(Float)하여 듀얼 모니터에 크게 띄워둘 수 있습니다.
+- **900×1600 세로형 스마트폰 모드**: 좁은 창 너비나 피벗 모니터 사용자를 위해 상단 화면 선택기, 명단 행 페이징(`◀ / ▶`), 열 묶음 순환 전환(`정보 1/N`) 기능을 완벽 지원합니다.
+- 레이아웃은 `data/ui_layout.ini`에 자동 보존됩니다. 상세한 활용법은 [UI 도킹 패널 및 세로형 모드 가이드](introduction/ui-guide)를 확인하세요.
+
+---
+
+## 4. 상황별 동적 BGM 시스템 (커스텀 음악 지원)
+
+- **일반 경영 ↔ 무대 배틀 BGM 자동 전환**: 평상시 메뉴와 선수 관리 중에는 차분한 경영 음악이 이어지며, 경기 관전 탭에 진입하면 박진감 넘치는 배틀 사운드로 자동 전환됩니다.
+- **나만의 플레이리스트 추가**: `assets/audio/bgm/default/` 및 `battle/` 폴더에 소장 중인 MP3나 WAV 음원을 넣고 상단 메뉴에서 새로고침만 누르면 즉시 게임 내 셔플 목록에 추가됩니다.
+- 상세한 조작법은 [BGM 시스템 가이드](introduction/bgm-system)를 참고하세요.
+
+---
+
+## 5. 24차 전문 기록실과 11대 시즌 시상식
+
+- **5대 전문 기록실**: 개인 순위, 선수 검색, 기획사 순위, 정규 30일 일람, 1:1 비교 분석 탭을 통해 리그의 모든 역사를 조회할 수 있습니다.
+- **시즌 개인상 11종**: 정규 리그 585경기 성적을 바탕으로 수여되는 시즌 MVP, 올해의 신인왕, 베스트 리더상 및 8대 능력치별 매력상이 준비되어 있습니다.
+- 상세한 내용은 [아이돌 개인 기록 및 기록실](records/idol-records) 및 [시즌 개인 시상식 11대 부문](records/season-awards)을 확인하세요.
+c:Te72,
+## 1. 정밀한 스탯과 잠재력(PA) 시스템
+
+IDOL Manager의 모든 선수는 **8개의 가시적 능력치**와 보이지 않는 **숨겨진 잠재력(PA)**을 가집니다.
+
+- **8대 가시 능력치**: 보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십 (각각 0-100 범위)
+- **현재 기량(CA)**: 8대 스탯의 평균치로, 경기 판정 주사위의 기준이 됩니다.
+- **잠재 능력(PA)**: 선수가 성장할 수 있는 이론적 상한선으로, 스카우트 리포트나 코치진의 평가를 통해서만 대략적인 범위를 추정할 수 있습니다.
+- **성장과 노화**: 매주 토요일 주간 정산 시 훈련을 통해 성장하며, 전성기(20대 초중반)를 지나면 능력치 하락(노화)이 점진적으로 시작됩니다.
+
+---
+
+## 2. 5인 무대 연출과 결정론적 경기 판정 엔진
+
+- **윗줄 3명, 아랫줄 2명의 다이아몬드 무대 배치**: 5인 출전 시 무대 중앙 대형 VS를 축으로 양 팀의 선수 카드가 입체적으로 배치되어 박진감 넘치는 대결을 선사합니다.
+- **60틱(Tick) 정밀 시뮬레이션**: 출전한 선수당 60회(주요 판정 30회 + 보조 판정 30회)의 판정을 거쳐 총 성공 점수로 승패를 가립니다.
+- **결정론적 스킵 동기화**: [경기 시작] 즉시 모든 주사위 결과가 DB에 안전하게 확정 저장되므로, 30초 동안 끝까지 흥미진진하게 관전하든 즉시 [스킵]하든 결과와 기록은 단 1의 오차도 없이 100% 동일합니다.
+- 상세한 원리는 [정규 경기 판정 엔진](matches/engine) 문서를 참고하세요.
+
+---
+
+## 3. UI 도킹 패널 및 900×1600 스마트폰 세로형 모드
+
+- **자유로운 화면 분할 도킹**: 선수단 명단, 일정표, 경기 무대, 판정 기록표의 경계선을 드래그하여 비율을 조절하고, 패널을 탭으로 결합하거나 창 분리(Float)하여 듀얼 모니터에 크게 띄워둘 수 있습니다.
+- **900×1600 세로형 스마트폰 모드**: 좁은 창 너비나 피벗 모니터 사용자를 위해 상단 화면 선택기, 명단 행 페이징(`◀ / ▶`), 열 묶음 순환 전환(`정보 1/N`) 기능을 완벽 지원합니다.
+- 레이아웃은 `data/ui_layout.ini`에 자동 보존됩니다. 상세한 활용법은 [UI 도킹 패널 및 세로형 모드 가이드](introduction/ui-guide)를 확인하세요.
+
+---
+
+## 4. 상황별 동적 BGM 시스템 (커스텀 음악 지원)
+
+- **일반 경영 ↔ 무대 배틀 BGM 자동 전환**: 평상시 메뉴와 선수 관리 중에는 차분한 경영 음악이 이어지며, 경기 관전 탭에 진입하면 박진감 넘치는 배틀 사운드로 자동 전환됩니다.
+- **나만의 플레이리스트 추가**: `assets/audio/bgm/default/` 및 `battle/` 폴더에 소장 중인 MP3나 WAV 음원을 넣고 상단 메뉴에서 새로고침만 누르면 즉시 게임 내 셔플 목록에 추가됩니다.
+- 상세한 조작법은 [BGM 시스템 가이드](introduction/bgm-system)를 참고하세요.
+
+---
+
+## 5. 24차 전문 기록실과 11대 시즌 시상식
+
+- **5대 전문 기록실**: 개인 순위, 선수 검색, 기획사 순위, 정규 30일 일람, 1:1 비교 분석 탭을 통해 리그의 모든 역사를 조회할 수 있습니다.
+- **시즌 개인상 11종**: 정규 리그 585경기 성적을 바탕으로 수여되는 시즌 MVP, 올해의 신인왕, 베스트 리더상 및 8대 능력치별 매력상이 준비되어 있습니다.
+- 상세한 내용은 [아이돌 개인 기록 및 기록실](records/idol-records) 및 [시즌 개인 시상식 11대 부문](records/season-awards)을 확인하세요.
+d:T1ba0,<h2 id="정밀한-스탯과-잠재력pa-시스템" class="wiki-heading group relative scroll-mt-24"><a href="#정밀한-스탯과-잠재력pa-시스템" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>정밀한 스탯과 잠재력(PA) 시스템</h2>
+<p>IDOL Manager의 모든 선수는 <strong>8개의 가시적 능력치</strong>와 보이지 않는 **<a href="/wiki/idols/potential" class="wiki-auto-link">숨겨진 잠재력</a>(<a href="/wiki/idols/potential" class="wiki-auto-link">PA</a>)**을 가집니다.</p>
+<ul>
+<li><strong>8대 가시 능력치</strong>: 보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십 (각각 0-100 범위)</li>
+<li><strong>현재 기량(<a href="/wiki/idols/attributes" class="wiki-auto-link">CA</a>)</strong>: 8대 스탯의 평균치로, 경기 판정 주사위의 기준이 됩니다.</li>
+<li><strong>잠재 능력(<a href="/wiki/idols/potential" class="wiki-auto-link">PA</a>)</strong>: 선수가 성장할 수 있는 이론적 상한선으로, 스카우트 리포트나 코치진의 평가를 통해서만 대략적인 범위를 추정할 수 있습니다.</li>
+<li><strong>성장과 <a href="/wiki/idols/growth-aging" class="wiki-auto-link">노화</a></strong>: 매주 토요일 주간 정산 시 훈련을 통해 성장하며, 전성기(20대 초중반)를 지나면 능력치 하락(<a href="/wiki/idols/growth-aging" class="wiki-auto-link">노화</a>)이 점진적으로 시작됩니다.</li>
+</ul>
+<hr>
+<h2 id="5인-무대-연출과-결정론적-경기-판정-엔진" class="wiki-heading group relative scroll-mt-24"><a href="#5인-무대-연출과-결정론적-경기-판정-엔진" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>5인 무대 연출과 결정론적 경기 판정 엔진</h2>
+<ul>
+<li><strong>윗줄 3명, 아랫줄 2명의 다이아몬드 무대 배치</strong>: 5인 출전 시 무대 중앙 대형 VS를 축으로 양 팀의 선수 카드가 입체적으로 배치되어 박진감 넘치는 대결을 선사합니다.</li>
+<li><strong><a href="/wiki/matches/engine" class="wiki-auto-link">60틱</a>(Tick) 정밀 시뮬레이션</strong>: 출전한 선수당 60회(주요 판정 30회 + 보조 판정 30회)의 판정을 거쳐 총 성공 점수로 승패를 가립니다.</li>
+<li><strong>결정론적 스킵 동기화</strong>: [경기 시작] 즉시 모든 주사위 결과가 DB에 안전하게 확정 저장되므로, 30초 동안 끝까지 흥미진진하게 관전하든 즉시 [스킵]하든 결과와 기록은 단 1의 오차도 없이 100% 동일합니다.</li>
+<li>상세한 원리는 <a href="matches/engine">정규 경기 판정 엔진</a> 문서를 참고하세요.</li>
+</ul>
+<hr>
+<h2 id="ui-도킹-패널-및-9001600-스마트폰-세로형-모드" class="wiki-heading group relative scroll-mt-24"><a href="#ui-도킹-패널-및-9001600-스마트폰-세로형-모드" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>UI 도킹 패널 및 900×1600 스마트폰 세로형 모드</h2>
+<ul>
+<li><strong>자유로운 화면 분할 도킹</strong>: 선수단 명단, 일정표, 경기 무대, 판정 기록표의 경계선을 드래그하여 비율을 조절하고, 패널을 탭으로 결합하거나 창 분리(Float)하여 듀얼 모니터에 크게 띄워둘 수 있습니다.</li>
+<li><strong>900×1600 세로형 스마트폰 모드</strong>: 좁은 창 너비나 피벗 모니터 사용자를 위해 상단 화면 선택기, 명단 행 페이징(<code>◀ / ▶</code>), 열 묶음 순환 전환(<code>정보 1/N</code>) 기능을 완벽 지원합니다.</li>
+<li>레이아웃은 <code>data/ui_layout.ini</code>에 자동 보존됩니다. 상세한 활용법은 <a href="introduction/ui-guide">UI 도킹 패널 및 세로형 모드 가이드</a>를 확인하세요.</li>
+</ul>
+<hr>
+<h2 id="상황별-동적-bgm-시스템-커스텀-음악-지원" class="wiki-heading group relative scroll-mt-24"><a href="#상황별-동적-bgm-시스템-커스텀-음악-지원" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">4.</span>상황별 동적 BGM 시스템 (커스텀 음악 지원)</h2>
+<ul>
+<li><strong>일반 경영 ↔ 무대 배틀 BGM 자동 전환</strong>: 평상시 메뉴와 선수 관리 중에는 차분한 경영 음악이 이어지며, 경기 관전 탭에 진입하면 박진감 넘치는 배틀 사운드로 자동 전환됩니다.</li>
+<li><strong>나만의 플레이리스트 추가</strong>: <code>assets/audio/bgm/default/</code> 및 <code>battle/</code> 폴더에 소장 중인 MP3나 WAV 음원을 넣고 상단 메뉴에서 새로고침만 누르면 즉시 게임 내 셔플 목록에 추가됩니다.</li>
+<li>상세한 조작법은 <a href="introduction/bgm-system">BGM 시스템 가이드</a>를 참고하세요.</li>
+</ul>
+<hr>
+<h2 id="24차-전문-기록실과-11대-시즌-시상식" class="wiki-heading group relative scroll-mt-24"><a href="#24차-전문-기록실과-11대-시즌-시상식" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">5.</span>24차 전문 기록실과 11대 시즌 시상식</h2>
+<ul>
+<li><strong>5대 전문 기록실</strong>: 개인 순위, 선수 검색, <a href="/wiki/management/agencies" class="wiki-auto-link">기획사</a> 순위, 정규 30일 일람, 1:1 비교 분석 탭을 통해 리그의 모든 역사를 조회할 수 있습니다.</li>
+<li><strong>시즌 개인상 11종</strong>: <a href="/wiki/season/regular-league" class="wiki-auto-link">정규 리그</a> <a href="/wiki/season/regular-league" class="wiki-auto-link">585경기</a> 성적을 바탕으로 수여되는 시즌 <a href="/wiki/records/season-awards" class="wiki-auto-link">MVP</a>, 올해의 <a href="/wiki/records/season-awards" class="wiki-auto-link">신인왕</a>, 베스트 <a href="/wiki/records/season-awards" class="wiki-auto-link">리더상</a> 및 8대 능력치별 매력상이 준비되어 있습니다.</li>
+<li>상세한 내용은 <a href="records/idol-records">아이돌 개인 기록 및 기록실</a> 및 <a href="records/season-awards">시즌 개인 시상식 11대 부문</a>을 확인하세요.</li>
+</ul>
+10:{"id":"정밀한-스탯과-잠재력pa-시스템","text":"정밀한 스탯과 잠재력(PA) 시스템","level":2,"number":"1."}
+11:{"id":"5인-무대-연출과-결정론적-경기-판정-엔진","text":"5인 무대 연출과 결정론적 경기 판정 엔진","level":2,"number":"2."}
+12:{"id":"ui-도킹-패널-및-9001600-스마트폰-세로형-모드","text":"UI 도킹 패널 및 900×1600 스마트폰 세로형 모드","level":2,"number":"3."}
+13:{"id":"상황별-동적-bgm-시스템-커스텀-음악-지원","text":"상황별 동적 BGM 시스템 (커스텀 음악 지원)","level":2,"number":"4."}
+14:{"id":"24차-전문-기록실과-11대-시즌-시상식","text":"24차 전문 기록실과 11대 시즌 시상식","level":2,"number":"5."}
+f:["$10","$11","$12","$13","$14"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-introduction","className":"text-[#553C9A] hover:underline font-medium","children":"게임 소개"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-11-03"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"게임 소개"}],false]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"핵심 게임 특징"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","게임특징",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","게임특징"]}],["$","span","시스템",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","시스템"]}],["$","span","메커니즘",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","메커니즘"]}],["$","span","도킹패널",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","도킹패널"]}],["$","span","BGM",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","BGM"]}],["$","span","기록실",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","기록실"]}]]]}]]}],["$","$La",null,{"doc":{"title":"핵심 게임 특징","description":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개","category":"게임 소개","categoryId":"introduction","tags":["게임특징","시스템","메커니즘","도킹패널","BGM","기록실"],"updatedAt":"2026-11-03","status":"confirmed","infobox":{"선수단 체계":"1군 5인 / 2군 11인 / 연습생 무제한","능력치 체계":"8대 스탯 (0-100) + 숨겨진 PA (잠재력)","경기 방식":"30종 콘텐츠별 성공 판정 총합 대결 (5인 무대 배치)","일정 체계":"30주 시즌제 (210일 고정 주기)","인터페이스":"도킹 패널 워크스페이스 & 900×1600 세로 모드","사운드 시스템":"상황별 동적 BGM (커스텀 음악 지원)"},"related":["introduction/overview","introduction/bgm-system","introduction/ui-guide","idols/attributes","matches/engine"],"slug":"introduction/features","path":"/wiki/introduction/features","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"정밀한-스탯과-잠재력pa-시스템","text":"정밀한 스탯과 잠재력(PA) 시스템","level":2,"number":"1."},{"id":"5인-무대-연출과-결정론적-경기-판정-엔진","text":"5인 무대 연출과 결정론적 경기 판정 엔진","level":2,"number":"2."},{"id":"ui-도킹-패널-및-9001600-스마트폰-세로형-모드","text":"UI 도킹 패널 및 900×1600 스마트폰 세로형 모드","level":2,"number":"3."},{"id":"상황별-동적-bgm-시스템-커스텀-음악-지원","text":"상황별 동적 BGM 시스템 (커스텀 음악 지원)","level":2,"number":"4."},{"id":"24차-전문-기록실과-11대-시즌-시상식","text":"24차 전문 기록실과 11대 시즌 시상식","level":2,"number":"5."}],"backlinks":[]}}],["$","section",null,{"className":"mt-10 pt-5 border-t border-[#DDD8E6]","children":[["$","div",null,{"className":"flex items-center gap-1.5 font-bold text-xs sm:text-sm text-[#1F192C] mb-3","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4 text-[#58307E]","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"관련 문서"}]]}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs","children":[["$","$L7","matches/engine",{"href":"/wiki/matches/engine","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"정규 경기 판정 엔진 및 무대 시각화"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"출전자 1인당 60틱 이벤트 판정, 주요/보조 스탯 추첨, 5인 무대 연출 및 스킵 난수 동기화 원리"}]]}],["$","$L7","introduction/ui-guide",{"href":"/wiki/introduction/ui-guide","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"UI 도킹 패널 및 세로형 모드 가이드"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"자유로운 화면 분할 도킹 시스템, 별도 창 분리(Float) 기능, 900×1600 스마트폰 스타일 세로형 모드 활용법"}]]}],["$","$L7","introduction/bgm-system",{"href":"/wiki/introduction/bgm-system","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"BGM 시스템과 음악 설정 가이드"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"인게임 배경음악 시스템, 일반/배틀 음악 자동 셔플, 커스텀 MP3·WAV 곡 추가 및 설정 조작법"}]]}],["$","$L7","introduction/overview",{"href":"/wiki/introduction/overview","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"게임 소개 및 개요"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"Windows PC용 아이돌 기획사 경영 시뮬레이션 게임 IDOL Manager의 기본 개요와 기획 의도"}]]}],["$","$L7","idols/attributes",{"href":"/wiki/idols/attributes","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"8대 능력치 및 CA 산정"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"보컬, 댄스, 랩, 예능, 외모, 신체, 지성, 리더십의 역할과 현재 실력(CA) 산정 공식"}]]}]]}]]}],["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","$L7",null,{"href":"/wiki/introduction/installation","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left w-4 h-4 flex-shrink-0","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}],["$","div",null,{"className":"text-left truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"이전 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"설치, 실행 및 세이브 파일 관리"}]]}]]}],["$","$L7",null,{"href":"/wiki/introduction/bgm-system","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%] ml-auto","children":[["$","div",null,{"className":"text-right truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"다음 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"BGM 시스템과 음악 설정 가이드"}]]}],["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-right w-4 h-4 flex-shrink-0","children":[["$","path","mthhwq",{"d":"m9 18 6-6-6-6"}],"$undefined"]}]]}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"핵심 게임 특징 — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"핵심 게임 특징 — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"핵심 게임 특징 — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개"}]]
+1:null

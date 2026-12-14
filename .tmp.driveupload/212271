@@ -1,0 +1,222 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","idols/growth-aging","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","idols/growth-aging","c"],{"children":["__PAGE__?{\"slug\":[\"idols\",\"growth-aging\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","idols/growth-aging","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:T136d,
+## 1. 개요
+
+IDOL Manager의 선수 성장은 매일 조금씩 오르는 방식이 아니라, 지난 일주일간의 실전 경기와 훈련 성과를 모아 **매주 토요일 정규 경기 마감 후 정산**에서 일괄 처리됩니다.
+
+- **일요일 경기 처리 규칙**: 토요일 성장 정산 이후 치러지는 일요일 경기(정규 경기 또는 특별전)의 판정 기록은 **다음 주 토요일 성장 집계에 합산**됩니다. 정규 24주차 일요일 경기 기록은 시즌 종료 과정에서 누락되지 않도록 별도 마감됩니다.
+- **성장 상한선**: 성장은 선수의 신분(1군 / 2군 / 연습생)에 따라 서로 다른 메커니즘을 따르며, 개별 잠재력 상한(개별 PA)을 절대 초과할 수 없습니다.
+
+## 2. 신분별 기본 성장 규칙
+
+### [1군 기본 성장: 실전 경험 기반]
+- 지난주 경기에서 개별 주요 능력치 판정의 **성공 횟수**를 집계합니다.
+- **성공 1위 능력치**: 확률 **(100 - 현재 능력치) × 3%** (최대 100%)로 +1 상승 시도.
+- **성공 2위 능력치**: 확률 **(100 - 현재 능력치) × 2%** (최대 100%)로 +1 상승 시도.
+- 위 두 능력치는 하락 후보에서 완전 제외됩니다.
+- **사용 빈도가 가장 적은 스탯 1·2위**: 1위는 (현재 능력치)% 확률로 -1, 2위는 (현재 능력치 ÷ 2)% 확률로 -1 하락 위험.
+- **출전 취소 페널티**: 해당 주에 부상을 당했거나 3일 이상 연속 출전한 선수는 상승 판정 2회가 전면 취소됩니다 (감소 판정은 유지).
+- **무출전 페널티**: 1군에 등록되었으나 한 주 동안 단 1경기도 출전하지 못한 선수는 서로 다른 무작위 능력치 2개가 자동으로 각각 -1 차감됩니다.
+
+### [2군 기본 성장: 안정적 훈련]
+- 매주 토요일, 2군 선수마다 **서로 다른 능력치 3개를 무작위로 선정**하여 개별 판정을 진행합니다.
+- 각 능력치 A에 대해 상승·하락·유지를 독립 판정합니다:
+  - **상승 확률 (+1)**: (100 - A) × 2%
+  - **하락 확률 (-1)**: A ÷ 2%
+  - **유지 확률 (변동 없음)**: (100 - A) ÷ 2%
+- 각 판정은 독립적으로 실시하며, 성공한 항목 중 확률값이 가장 큰 항목을 우선 적용하는 최신 설계입니다. (동률 또는 전부 실패 시의 세부 처리 규칙은 코드 검증 대상)
+- **선택적 집중 훈련**: 선수당 주 15만 원 추가 지출 시, 지정된 능력치는 하락 판정 없이 기본 (100 - A) × 2%, 코치 추천 강점인 경우 **(100 - A) × 3.5%** 확률로 +1 상승합니다.
+- **2군 기본 훈련비**: 선수당 매주 10만 원 발생.
+- **2군 리더 효과**: 2군 리더는 매주 **(리더십 점수 ÷ 2)%** 확률로 2군 선수 1명에게 스탯 +1 보너스를 부여할 수 있습니다.
+
+### [연습생 기본 성장: 무감소 안전 육성]
+- 매주 서로 다른 4개 능력치를 무작위 선정.
+- 각 능력치마다 **(100 - 현재 능력치) × 1.5%** 확률로 +1 상승 판정.
+- **연습생은 일반 훈련에서 능력치 하락(감소)이 절대 발생하지 않습니다.**
+
+## 3. 잠재력 격차에 따른 '추가 급성장' (전 신분 공통)
+
+현재 8개 능력치 평균(CA)과 숨겨진 8개 잠재력 상한의 산술평균(전체 PA)의 차이를 **잠재력 격차 D = 전체 PA - CA**라고 합니다. (CA와 PA는 평균값이므로 실수형 수치입니다.)
+
+모든 선수는 신분과 무관하게 매주 **토요일**마다 **2번의 독립적인 추가 성장 판정**을 받습니다.
+판정 성공 시, 개별 잠재력 상한(개별 PA)에 아직 도달하지 않은 능력치 중 하나를 균등 무작위로 선정하여 +1을 적용합니다.
+
+| 잠재력 격차 범위 (D) | 판정 1회당 성공 확률 | 설명 |
+| :--- | :--- | :--- |
+| **D >= 30** (초대형 유망주) | **50%** | 주당 최대 +2점 폭풍 성장 가능 |
+| **20 <= D < 30** (대형 유망주) | **40%** | 높은 확률로 +1 - +2점 성장 |
+| **10 < D < 20** (일반 유망주) | **25%** | 꾸준한 성장 |
+| **0 < D <= 10** (잠재력 한계 임박) | **10%** | 완만한 성장 (※ D가 정확히 10인 경우 10% 구간 적용) |
+| **D <= 0** (완성형 / 상한 도달) | **0% (성장 없음)** | 추가 성장 불가 (잠재력 상한 도달) |
+
+## 4. 노화 감소 (Aging)
+
+정규 시즌 짝수 주차(2, 4, 6, 8, ... 24주차) **토요일** 경기 종료 후에는 나이 든 베테랑 선수들에게 **노화 감소**가 발생합니다 (시즌당 총 12회 정산).
+
+- **만 27세 이하**: 노화 감소 전혀 없음
+- **만 28-29세**: 2주마다 무작위 능력치 1개 **-1점** (연간 총 12점 하락)
+- **만 30세 이상**: 2주마다 서로 다른 능력치 2개 각 **-1점** (연간 총 24점 하락)
+- 능력치는 0점 아래로 내려가지 않으며, 뛰어난 활약으로 얻은 성장치와 상쇄될 수 있습니다.
+c:T136d,
+## 1. 개요
+
+IDOL Manager의 선수 성장은 매일 조금씩 오르는 방식이 아니라, 지난 일주일간의 실전 경기와 훈련 성과를 모아 **매주 토요일 정규 경기 마감 후 정산**에서 일괄 처리됩니다.
+
+- **일요일 경기 처리 규칙**: 토요일 성장 정산 이후 치러지는 일요일 경기(정규 경기 또는 특별전)의 판정 기록은 **다음 주 토요일 성장 집계에 합산**됩니다. 정규 24주차 일요일 경기 기록은 시즌 종료 과정에서 누락되지 않도록 별도 마감됩니다.
+- **성장 상한선**: 성장은 선수의 신분(1군 / 2군 / 연습생)에 따라 서로 다른 메커니즘을 따르며, 개별 잠재력 상한(개별 PA)을 절대 초과할 수 없습니다.
+
+## 2. 신분별 기본 성장 규칙
+
+### [1군 기본 성장: 실전 경험 기반]
+- 지난주 경기에서 개별 주요 능력치 판정의 **성공 횟수**를 집계합니다.
+- **성공 1위 능력치**: 확률 **(100 - 현재 능력치) × 3%** (최대 100%)로 +1 상승 시도.
+- **성공 2위 능력치**: 확률 **(100 - 현재 능력치) × 2%** (최대 100%)로 +1 상승 시도.
+- 위 두 능력치는 하락 후보에서 완전 제외됩니다.
+- **사용 빈도가 가장 적은 스탯 1·2위**: 1위는 (현재 능력치)% 확률로 -1, 2위는 (현재 능력치 ÷ 2)% 확률로 -1 하락 위험.
+- **출전 취소 페널티**: 해당 주에 부상을 당했거나 3일 이상 연속 출전한 선수는 상승 판정 2회가 전면 취소됩니다 (감소 판정은 유지).
+- **무출전 페널티**: 1군에 등록되었으나 한 주 동안 단 1경기도 출전하지 못한 선수는 서로 다른 무작위 능력치 2개가 자동으로 각각 -1 차감됩니다.
+
+### [2군 기본 성장: 안정적 훈련]
+- 매주 토요일, 2군 선수마다 **서로 다른 능력치 3개를 무작위로 선정**하여 개별 판정을 진행합니다.
+- 각 능력치 A에 대해 상승·하락·유지를 독립 판정합니다:
+  - **상승 확률 (+1)**: (100 - A) × 2%
+  - **하락 확률 (-1)**: A ÷ 2%
+  - **유지 확률 (변동 없음)**: (100 - A) ÷ 2%
+- 각 판정은 독립적으로 실시하며, 성공한 항목 중 확률값이 가장 큰 항목을 우선 적용하는 최신 설계입니다. (동률 또는 전부 실패 시의 세부 처리 규칙은 코드 검증 대상)
+- **선택적 집중 훈련**: 선수당 주 15만 원 추가 지출 시, 지정된 능력치는 하락 판정 없이 기본 (100 - A) × 2%, 코치 추천 강점인 경우 **(100 - A) × 3.5%** 확률로 +1 상승합니다.
+- **2군 기본 훈련비**: 선수당 매주 10만 원 발생.
+- **2군 리더 효과**: 2군 리더는 매주 **(리더십 점수 ÷ 2)%** 확률로 2군 선수 1명에게 스탯 +1 보너스를 부여할 수 있습니다.
+
+### [연습생 기본 성장: 무감소 안전 육성]
+- 매주 서로 다른 4개 능력치를 무작위 선정.
+- 각 능력치마다 **(100 - 현재 능력치) × 1.5%** 확률로 +1 상승 판정.
+- **연습생은 일반 훈련에서 능력치 하락(감소)이 절대 발생하지 않습니다.**
+
+## 3. 잠재력 격차에 따른 '추가 급성장' (전 신분 공통)
+
+현재 8개 능력치 평균(CA)과 숨겨진 8개 잠재력 상한의 산술평균(전체 PA)의 차이를 **잠재력 격차 D = 전체 PA - CA**라고 합니다. (CA와 PA는 평균값이므로 실수형 수치입니다.)
+
+모든 선수는 신분과 무관하게 매주 **토요일**마다 **2번의 독립적인 추가 성장 판정**을 받습니다.
+판정 성공 시, 개별 잠재력 상한(개별 PA)에 아직 도달하지 않은 능력치 중 하나를 균등 무작위로 선정하여 +1을 적용합니다.
+
+| 잠재력 격차 범위 (D) | 판정 1회당 성공 확률 | 설명 |
+| :--- | :--- | :--- |
+| **D >= 30** (초대형 유망주) | **50%** | 주당 최대 +2점 폭풍 성장 가능 |
+| **20 <= D < 30** (대형 유망주) | **40%** | 높은 확률로 +1 - +2점 성장 |
+| **10 < D < 20** (일반 유망주) | **25%** | 꾸준한 성장 |
+| **0 < D <= 10** (잠재력 한계 임박) | **10%** | 완만한 성장 (※ D가 정확히 10인 경우 10% 구간 적용) |
+| **D <= 0** (완성형 / 상한 도달) | **0% (성장 없음)** | 추가 성장 불가 (잠재력 상한 도달) |
+
+## 4. 노화 감소 (Aging)
+
+정규 시즌 짝수 주차(2, 4, 6, 8, ... 24주차) **토요일** 경기 종료 후에는 나이 든 베테랑 선수들에게 **노화 감소**가 발생합니다 (시즌당 총 12회 정산).
+
+- **만 27세 이하**: 노화 감소 전혀 없음
+- **만 28-29세**: 2주마다 무작위 능력치 1개 **-1점** (연간 총 12점 하락)
+- **만 30세 이상**: 2주마다 서로 다른 능력치 2개 각 **-1점** (연간 총 24점 하락)
+- 능력치는 0점 아래로 내려가지 않으며, 뛰어난 활약으로 얻은 성장치와 상쇄될 수 있습니다.
+d:T276a,<h2 id="개요" class="wiki-heading group relative scroll-mt-24"><a href="#개요" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>개요</h2>
+<p>IDOL Manager의 선수 성장은 매일 조금씩 오르는 방식이 아니라, 지난 일주일간의 실전 경기와 훈련 성과를 모아 <strong>매주 토요일 정규 경기 마감 후 정산</strong>에서 일괄 처리됩니다.</p>
+<ul>
+<li><strong>일요일 경기 처리 규칙</strong>: 토요일 성장 정산 이후 치러지는 일요일 경기(정규 경기 또는 <a href="/wiki/matches/special-matches" class="wiki-auto-link">특별전</a>)의 판정 기록은 <strong>다음 주 토요일 성장 집계에 합산</strong>됩니다. 정규 24주차 일요일 경기 기록은 시즌 종료 과정에서 누락되지 않도록 별도 마감됩니다.</li>
+<li><strong>성장 상한선</strong>: 성장은 선수의 신분(<a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> / <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> / <a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생</a>)에 따라 서로 다른 메커니즘을 따르며, 개별 <a href="/wiki/idols/potential" class="wiki-auto-link">잠재력</a> 상한(개별 <a href="/wiki/idols/potential" class="wiki-auto-link">PA</a>)을 절대 초과할 수 없습니다.</li>
+</ul>
+<h2 id="신분별-기본-성장-규칙" class="wiki-heading group relative scroll-mt-24"><a href="#신분별-기본-성장-규칙" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>신분별 기본 성장 규칙</h2>
+<h3 id="1군-기본-성장-실전-경험-기반" class="wiki-heading group relative scroll-mt-24"><a href="#1군-기본-성장-실전-경험-기반" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.1.</span>[1군 기본 성장: 실전 경험 기반]</h3>
+<ul>
+<li>지난주 경기에서 개별 <a href="/wiki/matches/contents" class="wiki-auto-link">주요 능력치</a> 판정의 <strong>성공 횟수</strong>를 집계합니다.</li>
+<li><strong>성공 1위 능력치</strong>: 확률 <strong>(100 - 현재 능력치) × 3%</strong> (최대 100%)로 +1 상승 시도.</li>
+<li><strong>성공 2위 능력치</strong>: 확률 <strong>(100 - 현재 능력치) × 2%</strong> (최대 100%)로 +1 상승 시도.</li>
+<li>위 두 능력치는 하락 후보에서 완전 제외됩니다.</li>
+<li><strong>사용 빈도가 가장 적은 스탯 1·2위</strong>: 1위는 (현재 능력치)% 확률로 -1, 2위는 (현재 능력치 ÷ 2)% 확률로 -1 하락 위험.</li>
+<li><strong>출전 취소 페널티</strong>: 해당 주에 부상을 당했거나 3일 이상 연속 출전한 선수는 상승 판정 2회가 전면 취소됩니다 (감소 판정은 유지).</li>
+<li><strong>무출전 페널티</strong>: 1군에 등록되었으나 한 주 동안 단 1경기도 출전하지 못한 선수는 서로 다른 무작위 능력치 2개가 자동으로 각각 -1 차감됩니다.</li>
+</ul>
+<h3 id="2군-기본-성장-안정적-훈련" class="wiki-heading group relative scroll-mt-24"><a href="#2군-기본-성장-안정적-훈련" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.2.</span>[2군 기본 성장: 안정적 훈련]</h3>
+<ul>
+<li>매주 토요일, <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 선수마다 <strong>서로 다른 능력치 3개를 무작위로 선정</strong>하여 개별 판정을 진행합니다.</li>
+<li>각 능력치 A에 대해 상승·하락·유지를 독립 판정합니다:
+<ul>
+<li><strong>상승 확률 (+1)</strong>: (100 - A) × 2%</li>
+<li><strong>하락 확률 (-1)</strong>: A ÷ 2%</li>
+<li><strong>유지 확률 (변동 없음)</strong>: (100 - A) ÷ 2%</li>
+</ul>
+</li>
+<li>각 판정은 독립적으로 실시하며, 성공한 항목 중 확률값이 가장 큰 항목을 우선 적용하는 최신 설계입니다. (동률 또는 전부 실패 시의 세부 처리 규칙은 코드 검증 대상)</li>
+<li><strong>선택적 집중 훈련</strong>: 선수당 주 15만 원 추가 지출 시, 지정된 능력치는 하락 판정 없이 기본 (100 - A) × 2%, <a href="/wiki/idols/coach-evaluation" class="wiki-auto-link">코치</a> 추천 강점인 경우 <strong>(100 - A) × 3.5%</strong> 확률로 +1 상승합니다.</li>
+<li><strong>2군 <a href="/wiki/management/salary" class="wiki-auto-link">기본 훈련비</a></strong>: 선수당 매주 10만 원 발생.</li>
+<li><strong><a href="/wiki/matches/leadership-bonus" class="wiki-auto-link">2군 리더</a> 효과</strong>: 2군 리더는 매주 <strong>(리더십 점수 ÷ 2)%</strong> 확률로 2군 선수 1명에게 스탯 +1 보너스를 부여할 수 있습니다.</li>
+</ul>
+<h3 id="연습생-기본-성장-무감소-안전-육성" class="wiki-heading group relative scroll-mt-24"><a href="#연습생-기본-성장-무감소-안전-육성" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.3.</span>[연습생 기본 성장: 무감소 안전 육성]</h3>
+<ul>
+<li>매주 서로 다른 4개 능력치를 무작위 선정.</li>
+<li>각 능력치마다 <strong>(100 - 현재 능력치) × 1.5%</strong> 확률로 +1 상승 판정.</li>
+<li><strong>연습생은 일반 훈련에서 능력치 하락(감소)이 절대 발생하지 않습니다.</strong></li>
+</ul>
+<h2 id="잠재력-격차에-따른-추가-급성장-전-신분-공통" class="wiki-heading group relative scroll-mt-24"><a href="#잠재력-격차에-따른-추가-급성장-전-신분-공통" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>잠재력 격차에 따른 '추가 급성장' (전 신분 공통)</h2>
+<p>현재 8개 능력치 평균(<a href="/wiki/idols/attributes" class="wiki-auto-link">CA</a>)과 숨겨진 8개 <a href="/wiki/idols/potential" class="wiki-auto-link">잠재력</a> 상한의 산술평균(전체 <a href="/wiki/idols/potential" class="wiki-auto-link">PA</a>)의 차이를 <strong>잠재력 격차 D = 전체 PA - <a href="/wiki/idols/attributes" class="wiki-auto-link">CA</a></strong>라고 합니다. (CA와 PA는 평균값이므로 실수형 수치입니다.)</p>
+<p>모든 선수는 신분과 무관하게 매주 <strong>토요일</strong>마다 <strong>2번의 독립적인 추가 성장 판정</strong>을 받습니다.
+판정 성공 시, 개별 잠재력 상한(개별 PA)에 아직 도달하지 않은 능력치 중 하나를 균등 무작위로 선정하여 +1을 적용합니다.</p>
+<div class="wiki-table-container overflow-x-auto my-6 rounded-lg border border-wiki-border bg-white shadow-xs"><table class="wiki-table min-w-full divide-y divide-wiki-border text-sm">
+<thead>
+<tr>
+<th align="left">잠재력 격차 범위 (D)</th>
+<th align="left">판정 1회당 성공 확률</th>
+<th align="left">설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>D >= 30</strong> (초대형 유망주)</td>
+<td align="left"><strong>50%</strong></td>
+<td align="left">주당 최대 +2점 폭풍 성장 가능</td>
+</tr>
+<tr>
+<td align="left"><strong>20 &#x3C;= D &#x3C; 30</strong> (대형 유망주)</td>
+<td align="left"><strong>40%</strong></td>
+<td align="left">높은 확률로 +1 - +2점 성장</td>
+</tr>
+<tr>
+<td align="left"><strong>10 &#x3C; D &#x3C; 20</strong> (일반 유망주)</td>
+<td align="left"><strong>25%</strong></td>
+<td align="left">꾸준한 성장</td>
+</tr>
+<tr>
+<td align="left"><strong>0 &#x3C; D &#x3C;= 10</strong> (잠재력 한계 임박)</td>
+<td align="left"><strong>10%</strong></td>
+<td align="left">완만한 성장 (※ D가 정확히 10인 경우 10% 구간 적용)</td>
+</tr>
+<tr>
+<td align="left"><strong>D &#x3C;= 0</strong> (완성형 / 상한 도달)</td>
+<td align="left"><strong>0% (성장 없음)</strong></td>
+<td align="left">추가 성장 불가 (잠재력 상한 도달)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="노화-감소-aging" class="wiki-heading group relative scroll-mt-24"><a href="#노화-감소-aging" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">4.</span>노화 감소 (Aging)</h2>
+<p>정규 시즌 짝수 주차(2, 4, 6, 8, ... 24주차) <strong>토요일</strong> 경기 종료 후에는 나이 든 베테랑 선수들에게 <strong>노화 감소</strong>가 발생합니다 (시즌당 총 12회 정산).</p>
+<ul>
+<li><strong>만 27세 이하</strong>: 노화 감소 전혀 없음</li>
+<li><strong>만 28-29세</strong>: 2주마다 무작위 능력치 1개 <strong>-1점</strong> (연간 총 12점 하락)</li>
+<li><strong>만 30세 이상</strong>: 2주마다 서로 다른 능력치 2개 각 <strong>-1점</strong> (연간 총 24점 하락)</li>
+<li>능력치는 0점 아래로 내려가지 않으며, 뛰어난 활약으로 얻은 성장치와 상쇄될 수 있습니다.</li>
+</ul>
+10:{"id":"개요","text":"개요","level":2,"number":"1."}
+11:{"id":"신분별-기본-성장-규칙","text":"신분별 기본 성장 규칙","level":2,"number":"2."}
+12:{"id":"1군-기본-성장-실전-경험-기반","text":"[1군 기본 성장: 실전 경험 기반]","level":3,"number":"2.1."}
+13:{"id":"2군-기본-성장-안정적-훈련","text":"[2군 기본 성장: 안정적 훈련]","level":3,"number":"2.2."}
+14:{"id":"연습생-기본-성장-무감소-안전-육성","text":"[연습생 기본 성장: 무감소 안전 육성]","level":3,"number":"2.3."}
+15:{"id":"잠재력-격차에-따른-추가-급성장-전-신분-공통","text":"잠재력 격차에 따른 '추가 급성장' (전 신분 공통)","level":2,"number":"3."}
+16:{"id":"노화-감소-aging","text":"노화 감소 (Aging)","level":2,"number":"4."}
+f:["$10","$11","$12","$13","$14","$15","$16"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-idols","className":"text-[#553C9A] hover:underline font-medium","children":"아이돌 시스템"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-10-27"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"아이돌 시스템"}],false]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"주간 성장 및 노화 시스템"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","성장",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","성장"]}],["$","span","훈련",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","훈련"]}],["$","span","노화",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","노화"]}],["$","span","추가성장",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","추가성장"]}],["$","span","토요일정산",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","토요일정산"]}]]]}]]}],["$","$La",null,{"doc":{"title":"주간 성장 및 노화 시스템","description":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소","category":"아이돌 시스템","categoryId":"idols","tags":["성장","훈련","노화","추가성장","토요일정산"],"updatedAt":"2026-10-27","status":"confirmed","infobox":{"정산 요일":"정규 시즌 매주 토요일 경기 종료 후 집계","1군 성장":"주간 주요 판정 성공 횟수 최다 스탯 상승","2군 훈련비":"기본 10만 원 / 집중 15만 원 추가","연습생 성장":"4개 스탯 독립 상승 / 감소 없음","노화 대상":"만 28세 이상 (2주 주기 짝수 주차 정산)","잠재력 격차 성장":"D 값에 따라 주당 최대 +2점 추가 성장"},"related":["idols/potential","idols/fatigue-injury","season/weekly-schedule"],"slug":"idols/growth-aging","path":"/wiki/idols/growth-aging","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"개요","text":"개요","level":2,"number":"1."},{"id":"신분별-기본-성장-규칙","text":"신분별 기본 성장 규칙","level":2,"number":"2."},{"id":"1군-기본-성장-실전-경험-기반","text":"[1군 기본 성장: 실전 경험 기반]","level":3,"number":"2.1."},{"id":"2군-기본-성장-안정적-훈련","text":"[2군 기본 성장: 안정적 훈련]","level":3,"number":"2.2."},{"id":"연습생-기본-성장-무감소-안전-육성","text":"[연습생 기본 성장: 무감소 안전 육성]","level":3,"number":"2.3."},{"id":"잠재력-격차에-따른-추가-급성장-전-신분-공통","text":"잠재력 격차에 따른 '추가 급성장' (전 신분 공통)","level":2,"number":"3."},{"id":"노화-감소-aging","text":"노화 감소 (Aging)","level":2,"number":"4."}],"backlinks":[{"slug":"beginner/step-07-weekly-routine","title":"07. 매주 무엇을 해야 하나?","category":"처음 시작하기","excerpt":"월요일 시장 및 선수단 점검부터 화요일 휴식, 수-일요일 5연전 경기까지 이어지는 실제 게임의 한 주간 플레이 사이클"},{"slug":"beginner/step-08-attributes-and-growth","title":"08. 아이돌 능력치와 선수 육성","category":"처음 시작하기","excerpt":"공식 8대 능력치, 현재 실력(CA)과 잠재력(PA)의 정의, 건강 상한 90 및 주간 성장과 피로·부상·노화 관리 규칙"},{"slug":"beginner/step-10-midseason-management","title":"10. 시즌 중 선수단과 기획사 운영","category":"처음 시작하기","excerpt":"시즌 중 열리는 FA 및 트레이드 이적 시장, 4주 정기 급여와 주간 후원금 관리, 흑자 경영을 유지하는 노하우"},{"slug":"draft/contracts","title":"시장연봉 산정 및 계약 협상 공식","category":"계약 및 영입","excerpt":"현재 실력(CA)과 최고 스탯 기준 시장연봉 산출 clamp 공식 및 제안 수락 확률 곡선"},{"slug":"faq/development-status","title":"개발 현황 및 버전 히스토리","category":"FAQ 및 개발 현황","excerpt":"최신 공식 배포본 v0.38.0(DB 37)까지의 구현 현황, 확정된 게임 규칙과 장기 검증 과제의 구분"},{"slug":"faq/frequently-asked","title":"자주 묻는 질문 (FAQ)","category":"FAQ 및 개발 현황","excerpt":"초보 대표님들이 가장 자주 묻는 질문과 시스템별 핵심 해결 가이드"},{"slug":"faq/known-issues","title":"알려진 문제 및 세이브 복구 안내","category":"FAQ 및 개발 현황","excerpt":"초기 편성 교착 복구 버튼 사용법, BGM 무음 점검, UI 레이아웃 초기화 및 DB 스키마 마이그레이션 안내"},{"slug":"idols/coach-evaluation","title":"코치 시스템 및 정성적 평가","category":"아이돌 시스템","excerpt":"1군·2군·연습생 전담 코치 3인의 역할과 서술형 잠재력 힌트 제공 원칙"},{"slug":"idols/fatigue-injury","title":"피로 및 부상 위험 관리","category":"아이돌 시스템","excerpt":"3일 연속 출전 피로 페널티, 1군 연속 등록 위험 배수 및 2군 휴식 초기화 원칙"},{"slug":"idols/health","title":"건강 상한 90 및 나이 증가 시 감소 규칙","category":"아이돌 시스템","excerpt":"최신 DB 15 확정 규칙인 건강 최대 상한 90, 비시즌 1세 증가 시 건강 1 감소 및 부상 확률 공식"},{"slug":"idols/potential","title":"숨겨진 잠재력 (PA) 및 성장 유형","category":"아이돌 시스템","excerpt":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리"},{"slug":"introduction/features","title":"핵심 게임 특징","category":"게임 소개","excerpt":"IDOL Manager만의 독창적인 시뮬레이션 시스템과 게임 메커니즘 소개"},{"slug":"introduction/overview","title":"게임 소개 및 개요","category":"게임 소개","excerpt":"Windows PC용 아이돌 기획사 경영 시뮬레이션 게임 IDOL Manager의 기본 개요와 기획 의도"},{"slug":"management/debt-liquidation","title":"자금 부족, 채무 및 강제 선수 매각","category":"기획사 경영","excerpt":"급여 미지급 시 리그 승점 2점 감점 중징계, 채무 누적 및 최고 연봉자 절반가 강제 매각"},{"slug":"management/salary","title":"정기 급여 및 구단 운영비 지출","category":"기획사 경영","excerpt":"4주 주기 6회 급여 지급, 1군 활동 인센티브 +10%/-10%, 훈련비 및 연습생 관리비"},{"slug":"season/founding-prep","title":"최초 창단 준비 7일 및 개막 일정","category":"게임 진행 및 일정","excerpt":"새 게임 시작 시 진행되는 16라운드 드래프트, 계약 협상, 연습생 추첨 및 개막까지의 상세 일정"},{"slug":"season/offseason","title":"비시즌 1주 진행 (7일 압축 스토브리그)","category":"게임 진행 및 일정","excerpt":"시즌 결산, 신규 70명 유입, 원소속 우선 재계약, 3R 통합 드래프트, FA 시장 요일별 진행 가이드"},{"slug":"season/structure","title":"시즌 30주 구조 및 날짜 체계","category":"게임 진행 및 일정","excerpt":"시즌 준비 1주, 정규 전반기 12주, 중간 정비 1주, 정규 후반기 12주, 포스트시즌 3주, 비시즌 1주 (총 210일)"},{"slug":"season/weekly-schedule","title":"주간 요일별 일정","category":"게임 진행 및 일정","excerpt":"정규 시즌 7일 주기의 요일별 활동, 시장 운영, 경기일 및 정산 규칙"}]}}],["$","section",null,{"className":"mt-10 pt-5 border-t border-[#DDD8E6]","children":[["$","div",null,{"className":"flex items-center gap-1.5 font-bold text-xs sm:text-sm text-[#1F192C] mb-3","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4 text-[#58307E]","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"관련 문서"}]]}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs","children":[["$","$L7","season/weekly-schedule",{"href":"/wiki/season/weekly-schedule","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"주간 요일별 일정"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"정규 시즌 7일 주기의 요일별 활동, 시장 운영, 경기일 및 정산 규칙"}]]}],["$","$L7","idols/potential",{"href":"/wiki/idols/potential","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"숨겨진 잠재력 (PA) 및 성장 유형"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"비공개 성장 상한선 PA, 특화형·균형형 분포 및 잠재력 격차에 따른 성장 원리"}]]}],["$","$L7","idols/fatigue-injury",{"href":"/wiki/idols/fatigue-injury","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"피로 및 부상 위험 관리"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"3일 연속 출전 피로 페널티, 1군 연속 등록 위험 배수 및 2군 휴식 초기화 원칙"}]]}]]}]]}],["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","$L7",null,{"href":"/wiki/idols/potential","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left w-4 h-4 flex-shrink-0","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}],["$","div",null,{"className":"text-left truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"이전 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"숨겨진 잠재력 (PA) 및 성장 유형"}]]}]]}],["$","$L7",null,{"href":"/wiki/idols/fatigue-injury","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%] ml-auto","children":[["$","div",null,{"className":"text-right truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"다음 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"피로 및 부상 위험 관리"}]]}],["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-right w-4 h-4 flex-shrink-0","children":[["$","path","mthhwq",{"d":"m9 18 6-6-6-6"}],"$undefined"]}]]}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"주간 성장 및 노화 시스템 — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"주간 성장 및 노화 시스템 — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"주간 성장 및 노화 시스템 — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"}]]
+1:null

@@ -1,0 +1,195 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","season/postseason","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","season/postseason","c"],{"children":["__PAGE__?{\"slug\":[\"season\",\"postseason\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","season/postseason","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:T12af,
+## 1. 개요 및 진출 자격
+
+정규 24주 대장정과 순위 결정전을 거쳐 확정된 **상위 4개 기획사(1-4위)**는 가을의 최강자를 가리는 **3주간의 포스트시즌 토너먼트**에 진출합니다.
+
+정규 1위는 결승전 직행이라는 강력한 혜택을 받으며, 시리즈 최종 우승팀만이 영예의 **시즌 챔피언 트로피**를 영구 보존하게 됩니다.
+
+## 2. 라운드별 대진 및 주간 일정
+
+포스트시즌은 매주 한 라운드씩 계단식(사다리형)으로 진행됩니다.
+
+```
+[포스트시즌 1주차] 정규 3위 vs 정규 4위 (준플레이오프)
+                        │
+                        ▼ (승자 진출)
+[포스트시즌 2주차] 정규 2위 vs 1R 승자 (플레이오프)
+                        │
+                        ▼ (승자 진출)
+[포스트시즌 3주차] 정규 1위 vs 2R 승자 (챔피언 결승 시리즈)
+                        │
+                        ▼
+                 ★ 시즌 챔피언 탄생 ★
+```
+
+### 각 주의 요일별 경기 진행:
+- **월요일**: 시리즈 준비 및 진출 팀 확정 (1주차는 동률 결정전 처리)
+- **화요일**: 대진 확인 및 경기 상대/콘텐츠 분석일
+- **수요일**: 시리즈 **1차전**
+- **목요일**: 시리즈 **2차전**
+- **금요일**: 시리즈 **3차전 (1승 1패인 경우에만 개최)**
+  - 어느 한 팀이 2승 0패로 먼저 2승을 달성하면 3차전은 취소되고 즉시 다음 라운드로 진출합니다.
+- **토요일 & 일요일**: 추가 경기 없음 (선수단 휴식)
+
+## 3. 금요일 3차전 특별 로스터 교체 규칙 및 피로 관리
+
+수요일과 목요일을 거쳐 양 팀이 **1승 1패**로 팽팽하게 맞선 경우, 금요일 최종 3차전 시작 직전에 한하여 **1군과 2군 프로 선수를 맞교환할 수 있는 특별 교체 권한**이 예외적으로 주어집니다.
+
+### A. 피로 관리의 핵심 원칙
+- **피로 규칙 복습**: 1-2일 연속 출전은 피로 페널티가 없으며, **3일째 연속 출전하는 당일 경기에서 유효 능력치 -10% 감쇄**가 발생합니다.
+- 따라서 수요일과 목요일에 모두 출전한 선수가 금요일 3차전에 또다시 출전하면 **수·목·금 3일 연속 출전으로 인해 당일 경기에서 피로 -10% 페널티가 발생**합니다. (수·목 2일 출전 자체만으로 2차전에서 -10%가 발생하는 것이 아닙니다.)
+- 이를 피하기 위해 수·목 연전에 나섰던 주전을 2군으로 내리고 체력이 온전한 2군 프로를 1군으로 올려 피로 감쇄 없이 100% 기량을 발휘하게 하는 전술적 교체가 핵심입니다.
+
+### B. 특별 교체의 엄격한 조건
+1. **1군 5명 유지**: 교체 후에도 1군은 반드시 정확히 5명을 유지해야 합니다.
+2. **프로 총원 준수**: 프로 총원(최대 16명)과 2군 정원(최대 11명) 한도를 준수해야 합니다.
+3. **외부 영입 불가**: 오직 기존 소속 1군과 2군 프로 선수 간의 맞교환만 가능하며, 새로운 연습생의 프로 데뷔나 FA 영입은 일절 허용되지 않습니다.
+4. **리더 재지정**: 만약 1군 리더로 지정되어 있던 선수를 2군으로 내릴 경우, 남아있는 1군 멤버 중 1명을 새 리더로 반드시 지정해야 합니다.
+5. **변경 불가 및 비가역성**: 경기 시작 버튼을 누르고 매치가 개시된 이후에는 출전 명단을 변경할 수 없으며, 3차전에서 교체한 로스터는 시리즈 종료 후 자동으로 원상복구되지 않고 그대로 유지됩니다.
+- AI 기획사 역시 동일한 규칙 아래 피로도와 부상을 고려하여 금요일 3차전 라인업 최적화를 수행합니다.
+
+## 4. 챔피언 트로피 및 우승 반지 (Championship Rings)
+
+3주차 결승 시리즈에서 최종 승리를 거둔 기획사는 구단 역사관에 **시즌 챔피언 트로피**를 영구 기록하며, 우승 당시 **1군 및 2군에 등록된 모든 프로 선수**에게 **우승 반지**가 공식 수여되어 개인 프로필 경력에 영구 보존됩니다.
+정규 시즌 1위 팀의 기록도 별도 보존되지만, 공식 챔피언 타이틀과 우승 반지는 포스트시즌 우승팀에게만 수여됩니다.
+
+## 5. 포스트시즌 2경기 연속 출전 제한
+
+포스트시즌 시리즈에서는 과도한 혹사를 방지하기 위해 **2경기 연속 출전 제한** 규칙이 적용됩니다.
+- 동일 포스트시즌 기간 중 2경기에 연속으로 출전한 프로 선수는 다음 기획사 경기에서 출전이 제한되므로, 1군과 2군 로테이션 및 금요일 3차전 특별 교체 권한을 전략적으로 활용해야 합니다.
+c:T12af,
+## 1. 개요 및 진출 자격
+
+정규 24주 대장정과 순위 결정전을 거쳐 확정된 **상위 4개 기획사(1-4위)**는 가을의 최강자를 가리는 **3주간의 포스트시즌 토너먼트**에 진출합니다.
+
+정규 1위는 결승전 직행이라는 강력한 혜택을 받으며, 시리즈 최종 우승팀만이 영예의 **시즌 챔피언 트로피**를 영구 보존하게 됩니다.
+
+## 2. 라운드별 대진 및 주간 일정
+
+포스트시즌은 매주 한 라운드씩 계단식(사다리형)으로 진행됩니다.
+
+```
+[포스트시즌 1주차] 정규 3위 vs 정규 4위 (준플레이오프)
+                        │
+                        ▼ (승자 진출)
+[포스트시즌 2주차] 정규 2위 vs 1R 승자 (플레이오프)
+                        │
+                        ▼ (승자 진출)
+[포스트시즌 3주차] 정규 1위 vs 2R 승자 (챔피언 결승 시리즈)
+                        │
+                        ▼
+                 ★ 시즌 챔피언 탄생 ★
+```
+
+### 각 주의 요일별 경기 진행:
+- **월요일**: 시리즈 준비 및 진출 팀 확정 (1주차는 동률 결정전 처리)
+- **화요일**: 대진 확인 및 경기 상대/콘텐츠 분석일
+- **수요일**: 시리즈 **1차전**
+- **목요일**: 시리즈 **2차전**
+- **금요일**: 시리즈 **3차전 (1승 1패인 경우에만 개최)**
+  - 어느 한 팀이 2승 0패로 먼저 2승을 달성하면 3차전은 취소되고 즉시 다음 라운드로 진출합니다.
+- **토요일 & 일요일**: 추가 경기 없음 (선수단 휴식)
+
+## 3. 금요일 3차전 특별 로스터 교체 규칙 및 피로 관리
+
+수요일과 목요일을 거쳐 양 팀이 **1승 1패**로 팽팽하게 맞선 경우, 금요일 최종 3차전 시작 직전에 한하여 **1군과 2군 프로 선수를 맞교환할 수 있는 특별 교체 권한**이 예외적으로 주어집니다.
+
+### A. 피로 관리의 핵심 원칙
+- **피로 규칙 복습**: 1-2일 연속 출전은 피로 페널티가 없으며, **3일째 연속 출전하는 당일 경기에서 유효 능력치 -10% 감쇄**가 발생합니다.
+- 따라서 수요일과 목요일에 모두 출전한 선수가 금요일 3차전에 또다시 출전하면 **수·목·금 3일 연속 출전으로 인해 당일 경기에서 피로 -10% 페널티가 발생**합니다. (수·목 2일 출전 자체만으로 2차전에서 -10%가 발생하는 것이 아닙니다.)
+- 이를 피하기 위해 수·목 연전에 나섰던 주전을 2군으로 내리고 체력이 온전한 2군 프로를 1군으로 올려 피로 감쇄 없이 100% 기량을 발휘하게 하는 전술적 교체가 핵심입니다.
+
+### B. 특별 교체의 엄격한 조건
+1. **1군 5명 유지**: 교체 후에도 1군은 반드시 정확히 5명을 유지해야 합니다.
+2. **프로 총원 준수**: 프로 총원(최대 16명)과 2군 정원(최대 11명) 한도를 준수해야 합니다.
+3. **외부 영입 불가**: 오직 기존 소속 1군과 2군 프로 선수 간의 맞교환만 가능하며, 새로운 연습생의 프로 데뷔나 FA 영입은 일절 허용되지 않습니다.
+4. **리더 재지정**: 만약 1군 리더로 지정되어 있던 선수를 2군으로 내릴 경우, 남아있는 1군 멤버 중 1명을 새 리더로 반드시 지정해야 합니다.
+5. **변경 불가 및 비가역성**: 경기 시작 버튼을 누르고 매치가 개시된 이후에는 출전 명단을 변경할 수 없으며, 3차전에서 교체한 로스터는 시리즈 종료 후 자동으로 원상복구되지 않고 그대로 유지됩니다.
+- AI 기획사 역시 동일한 규칙 아래 피로도와 부상을 고려하여 금요일 3차전 라인업 최적화를 수행합니다.
+
+## 4. 챔피언 트로피 및 우승 반지 (Championship Rings)
+
+3주차 결승 시리즈에서 최종 승리를 거둔 기획사는 구단 역사관에 **시즌 챔피언 트로피**를 영구 기록하며, 우승 당시 **1군 및 2군에 등록된 모든 프로 선수**에게 **우승 반지**가 공식 수여되어 개인 프로필 경력에 영구 보존됩니다.
+정규 시즌 1위 팀의 기록도 별도 보존되지만, 공식 챔피언 타이틀과 우승 반지는 포스트시즌 우승팀에게만 수여됩니다.
+
+## 5. 포스트시즌 2경기 연속 출전 제한
+
+포스트시즌 시리즈에서는 과도한 혹사를 방지하기 위해 **2경기 연속 출전 제한** 규칙이 적용됩니다.
+- 동일 포스트시즌 기간 중 2경기에 연속으로 출전한 프로 선수는 다음 기획사 경기에서 출전이 제한되므로, 1군과 2군 로테이션 및 금요일 3차전 특별 교체 권한을 전략적으로 활용해야 합니다.
+d:T24e7,<h2 id="개요-및-진출-자격" class="wiki-heading group relative scroll-mt-24"><a href="#개요-및-진출-자격" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>개요 및 진출 자격</h2>
+<p>정규 24주 대장정과 순위 결정전을 거쳐 확정된 **상위 4개 <a href="/wiki/management/agencies" class="wiki-auto-link">기획사</a>(1-4위)**는 가을의 최강자를 가리는 <strong>3주간의 포스트시즌 토너먼트</strong>에 진출합니다.</p>
+<p>정규 1위는 결승전 직행이라는 강력한 혜택을 받으며, 시리즈 최종 우승팀만이 영예의 <strong>시즌 챔피언 트로피</strong>를 영구 보존하게 됩니다.</p>
+<h2 id="라운드별-대진-및-주간-일정" class="wiki-heading group relative scroll-mt-24"><a href="#라운드별-대진-및-주간-일정" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>라운드별 대진 및 주간 일정</h2>
+<p>포스트시즌은 매주 한 라운드씩 계단식(사다리형)으로 진행됩니다.</p>
+<pre><code>[포스트시즌 1주차] 정규 3위 vs 정규 4위 (준플레이오프)
+                        │
+                        ▼ (승자 진출)
+[포스트시즌 2주차] 정규 2위 vs 1R 승자 (플레이오프)
+                        │
+                        ▼ (승자 진출)
+[포스트시즌 3주차] 정규 1위 vs 2R 승자 (챔피언 결승 시리즈)
+                        │
+                        ▼
+                 ★ 시즌 챔피언 탄생 ★
+</code></pre>
+<h3 id="각-주의-요일별-경기-진행" class="wiki-heading group relative scroll-mt-24"><a href="#각-주의-요일별-경기-진행" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.1.</span>각 주의 요일별 경기 진행:</h3>
+<ul>
+<li><strong>월요일</strong>: 시리즈 준비 및 진출 팀 확정 (1주차는 <a href="/wiki/season/tiebreaker" class="wiki-auto-link">동률 결정전</a> 처리)</li>
+<li><strong>화요일</strong>: 대진 확인 및 경기 상대/콘텐츠 분석일</li>
+<li><strong>수요일</strong>: 시리즈 <strong>1차전</strong></li>
+<li><strong>목요일</strong>: 시리즈 <strong>2차전</strong></li>
+<li><strong>금요일</strong>: 시리즈 <strong>3차전 (1승 1패인 경우에만 개최)</strong>
+<ul>
+<li>어느 한 팀이 2승 0패로 먼저 2승을 달성하면 3차전은 취소되고 즉시 다음 라운드로 진출합니다.</li>
+</ul>
+</li>
+<li><strong>토요일 &#x26; 일요일</strong>: 추가 경기 없음 (선수단 휴식)</li>
+</ul>
+<h2 id="금요일-3차전-특별-로스터-교체-규칙-및-피로-관리" class="wiki-heading group relative scroll-mt-24"><a href="#금요일-3차전-특별-로스터-교체-규칙-및-피로-관리" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>금요일 3차전 특별 로스터 교체 규칙 및 피로 관리</h2>
+<p>수요일과 목요일을 거쳐 양 팀이 <strong>1승 1패</strong>로 팽팽하게 맞선 경우, 금요일 최종 3차전 시작 직전에 한하여 <strong>1군과 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군 프로</a> 선수를 맞교환할 수 있는 특별 교체 권한</strong>이 예외적으로 주어집니다.</p>
+<h3 id="a-피로-관리의-핵심-원칙" class="wiki-heading group relative scroll-mt-24"><a href="#a-피로-관리의-핵심-원칙" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.1.</span>A. 피로 관리의 핵심 원칙</h3>
+<ul>
+<li><strong><a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">피로</a> 규칙 복습</strong>: 1-2일 연속 출전은 <a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">피로</a> 페널티가 없으며, <strong>3일째 연속 출전하는 당일 경기에서 유효 능력치 -10% 감쇄</strong>가 발생합니다.</li>
+<li>따라서 수요일과 목요일에 모두 출전한 선수가 금요일 3차전에 또다시 출전하면 <strong>수·목·금 3일 연속 출전으로 인해 당일 경기에서 피로 -10% 페널티가 발생</strong>합니다. (수·목 2일 출전 자체만으로 2차전에서 -10%가 발생하는 것이 아닙니다.)</li>
+<li>이를 피하기 위해 수·목 연전에 나섰던 주전을 2군으로 내리고 체력이 온전한 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 프로를 1군으로 올려 피로 감쇄 없이 100% 기량을 발휘하게 하는 전술적 교체가 핵심입니다.</li>
+</ul>
+<h3 id="b-특별-교체의-엄격한-조건" class="wiki-heading group relative scroll-mt-24"><a href="#b-특별-교체의-엄격한-조건" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.2.</span>B. 특별 교체의 엄격한 조건</h3>
+<ol>
+<li><strong><a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> 5명 유지</strong>: 교체 후에도 1군은 반드시 정확히 5명을 유지해야 합니다.</li>
+<li><strong>프로 총원 준수</strong>: 프로 총원(최대 16명)과 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 정원(최대 11명) 한도를 준수해야 합니다.</li>
+<li><strong>외부 영입 불가</strong>: 오직 기존 소속 1군과 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군 프로</a> 선수 간의 맞교환만 가능하며, 새로운 연습생의 프로 데뷔나 <a href="/wiki/draft/fa-market" class="wiki-auto-link">FA</a> 영입은 일절 허용되지 않습니다.</li>
+<li><strong><a href="/wiki/matches/leadership-bonus" class="wiki-auto-link">리더</a> 재지정</strong>: 만약 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> 리더로 지정되어 있던 선수를 2군으로 내릴 경우, 남아있는 1군 멤버 중 1명을 새 리더로 반드시 지정해야 합니다.</li>
+<li><strong>변경 불가 및 비가역성</strong>: 경기 시작 버튼을 누르고 매치가 개시된 이후에는 출전 명단을 변경할 수 없으며, 3차전에서 교체한 로스터는 시리즈 종료 후 자동으로 원상복구되지 않고 그대로 유지됩니다.</li>
+</ol>
+<ul>
+<li><a href="/wiki/management/ai-operations" class="wiki-auto-link">AI 기획사</a> 역시 동일한 규칙 아래 피로도와 부상을 고려하여 금요일 3차전 라인업 최적화를 수행합니다.</li>
+</ul>
+<h2 id="챔피언-트로피-및-우승-반지-championship-rings" class="wiki-heading group relative scroll-mt-24"><a href="#챔피언-트로피-및-우승-반지-championship-rings" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">4.</span>챔피언 트로피 및 우승 반지 (Championship Rings)</h2>
+<p>3주차 결승 시리즈에서 최종 승리를 거둔 기획사는 구단 역사관에 <strong>시즌 챔피언 트로피</strong>를 영구 기록하며, 우승 당시 <strong>1군 및 2군에 등록된 모든 프로 선수</strong>에게 <strong>우승 반지</strong>가 공식 수여되어 개인 프로필 경력에 영구 보존됩니다.
+정규 시즌 1위 팀의 기록도 별도 보존되지만, 공식 챔피언 타이틀과 우승 반지는 포스트시즌 우승팀에게만 수여됩니다.</p>
+<h2 id="포스트시즌-2경기-연속-출전-제한" class="wiki-heading group relative scroll-mt-24"><a href="#포스트시즌-2경기-연속-출전-제한" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">5.</span>포스트시즌 2경기 연속 출전 제한</h2>
+<p>포스트시즌 시리즈에서는 과도한 혹사를 방지하기 위해 <strong>2경기 연속 출전 제한</strong> 규칙이 적용됩니다.</p>
+<ul>
+<li>동일 포스트시즌 기간 중 2경기에 연속으로 출전한 프로 선수는 다음 <a href="/wiki/management/agencies" class="wiki-auto-link">기획사</a> 경기에서 출전이 제한되므로, 1군과 2군 로테이션 및 금요일 3차전 특별 교체 권한을 전략적으로 활용해야 합니다.</li>
+</ul>
+10:{"id":"개요-및-진출-자격","text":"개요 및 진출 자격","level":2,"number":"1."}
+11:{"id":"라운드별-대진-및-주간-일정","text":"라운드별 대진 및 주간 일정","level":2,"number":"2."}
+12:{"id":"각-주의-요일별-경기-진행","text":"각 주의 요일별 경기 진행:","level":3,"number":"2.1."}
+13:{"id":"금요일-3차전-특별-로스터-교체-규칙-및-피로-관리","text":"금요일 3차전 특별 로스터 교체 규칙 및 피로 관리","level":2,"number":"3."}
+14:{"id":"a-피로-관리의-핵심-원칙","text":"A. 피로 관리의 핵심 원칙","level":3,"number":"3.1."}
+15:{"id":"b-특별-교체의-엄격한-조건","text":"B. 특별 교체의 엄격한 조건","level":3,"number":"3.2."}
+16:{"id":"챔피언-트로피-및-우승-반지-championship-rings","text":"챔피언 트로피 및 우승 반지 (Championship Rings)","level":2,"number":"4."}
+17:{"id":"포스트시즌-2경기-연속-출전-제한","text":"포스트시즌 2경기 연속 출전 제한","level":2,"number":"5."}
+f:["$10","$11","$12","$13","$14","$15","$16","$17"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-season","className":"text-[#553C9A] hover:underline font-medium","children":"게임 진행 및 일정"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-10-27"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"게임 진행 및 일정"}],false]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"포스트시즌 3주 (가을 무대)"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"상위 4개 기획사의 3판 2선승제 토너먼트, 금요일 3차전 1·2군 특별 교체 및 챔피언 트로피"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","포스트시즌",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","포스트시즌"]}],["$","span","가을무대",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","가을무대"]}],["$","span","3판2선승",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","3판2선승"]}],["$","span","챔피언트로피",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","챔피언트로피"]}],["$","span","특별교체",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","특별교체"]}]]]}]]}],["$","$La",null,{"doc":{"title":"포스트시즌 3주 (가을 무대)","description":"상위 4개 기획사의 3판 2선승제 토너먼트, 금요일 3차전 1·2군 특별 교체 및 챔피언 트로피","category":"게임 진행 및 일정","categoryId":"season","tags":["포스트시즌","가을무대","3판2선승","챔피언트로피","특별교체"],"updatedAt":"2026-10-27","status":"confirmed","infobox":{"진출 자격":"정규 리그 최종 1-4위 기획사","진행 기간":"총 3주 (정규 24주 + 중간정비 1주 이후 3주)","시리즈 방식":"수·목·금 3판 2선승제","특별 교체":"금요일 3차전(1승 1패 시) 한정 1/2군 교체 허용","출전 제한":"부상 및 포스트시즌 2경기 연속 출전 제한 (휴식 필요)","최종 보상":"시즌 N 챔피언 트로피 & 소속 프로 전원 우승 반지 수여","성적 집계":"정규 117경기 및 개인상과 완전 분리"},"related":["season/tiebreaker","season/structure","records/season-awards"],"slug":"season/postseason","path":"/wiki/season/postseason","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"개요-및-진출-자격","text":"개요 및 진출 자격","level":2,"number":"1."},{"id":"라운드별-대진-및-주간-일정","text":"라운드별 대진 및 주간 일정","level":2,"number":"2."},{"id":"각-주의-요일별-경기-진행","text":"각 주의 요일별 경기 진행:","level":3,"number":"2.1."},{"id":"금요일-3차전-특별-로스터-교체-규칙-및-피로-관리","text":"금요일 3차전 특별 로스터 교체 규칙 및 피로 관리","level":2,"number":"3."},{"id":"a-피로-관리의-핵심-원칙","text":"A. 피로 관리의 핵심 원칙","level":3,"number":"3.1."},{"id":"b-특별-교체의-엄격한-조건","text":"B. 특별 교체의 엄격한 조건","level":3,"number":"3.2."},{"id":"챔피언-트로피-및-우승-반지-championship-rings","text":"챔피언 트로피 및 우승 반지 (Championship Rings)","level":2,"number":"4."},{"id":"포스트시즌-2경기-연속-출전-제한","text":"포스트시즌 2경기 연속 출전 제한","level":2,"number":"5."}],"backlinks":[{"slug":"beginner/step-01-game-intro","title":"01. IDOL Manager는 어떤 게임인가?","category":"처음 시작하기","excerpt":"기획사 매니저가 되어 10개 기획사 간의 치열한 리그를 치르고 우승을 향해 달리는 Windows PC용 경영 시뮬레이션의 전체 목표와 진행 방식 안내"},{"slug":"beginner/step-07-weekly-routine","title":"07. 매주 무엇을 해야 하나?","category":"처음 시작하기","excerpt":"월요일 시장 및 선수단 점검부터 화요일 휴식, 수-일요일 5연전 경기까지 이어지는 실제 게임의 한 주간 플레이 사이클"},{"slug":"beginner/step-11-postseason-and-awards","title":"11. 정규 시즌 종료와 포스트시즌","category":"처음 시작하기","excerpt":"정규 24주 종료 후 순위 산정, 동률 단판 결정전, 상위 4팀이 맞붙는 3주간의 플레이오프와 11개 시즌 개인 시상식"},{"slug":"beginner/step-12-offseason-next-season","title":"12. 비시즌과 다음 시즌 준비","category":"처음 시작하기","excerpt":"비시즌 1주(7일 압축 일정) 동안의 우선 재계약, 70명 신규 유입, 매년 3라운드 통합 드래프트, FA 시장 및 30주 시즌 순환 구조"},{"slug":"faq/development-status","title":"개발 현황 및 버전 히스토리","category":"FAQ 및 개발 현황","excerpt":"최신 공식 배포본 v0.38.0(DB 37)까지의 구현 현황, 확정된 게임 규칙과 장기 검증 과제의 구분"},{"slug":"faq/known-issues","title":"알려진 문제 및 세이브 복구 안내","category":"FAQ 및 개발 현황","excerpt":"초기 편성 교착 복구 버튼 사용법, BGM 무음 점검, UI 레이아웃 초기화 및 DB 스키마 마이그레이션 안내"},{"slug":"idols/coach-evaluation","title":"코치 시스템 및 정성적 평가","category":"아이돌 시스템","excerpt":"1군·2군·연습생 전담 코치 3인의 역할과 서술형 잠재력 힌트 제공 원칙"},{"slug":"idols/squad-tiers","title":"선수단 신분 체계 (1군·2군·연습생)","category":"아이돌 시스템","excerpt":"1군 5명, 2군 최대 11명, 프로 총원 최대 16명 및 인원 제한 없는 연습생 신분 규칙"},{"slug":"introduction/overview","title":"게임 소개 및 개요","category":"게임 소개","excerpt":"Windows PC용 아이돌 기획사 경영 시뮬레이션 게임 IDOL Manager의 기본 개요와 기획 의도"},{"slug":"management/agencies","title":"10개 참가 기획사","category":"기획사 경영","excerpt":"IDOL Manager 리그를 구성하는 10개 기획사 명단, 플레이어 구단 및 AI 경쟁 구단"},{"slug":"management/ai-operations","title":"AI 기획사 운영 정책 및 성향","category":"기획사 경영","excerpt":"안정형·균형형·공격형 성향, 비공개 PA 조회 금지 및 공정한 알고리즘 의사결정"},{"slug":"records/idol-records","title":"아이돌 개인 기록 및 24차 기록실 통계 시스템","category":"기록 및 시상식","excerpt":"5대 기록실 탭, 승리·패배 아이돌, 정규·특별전·포스트시즌 기록 분리, 27차 비동기 성능 최적화"},{"slug":"records/season-awards","title":"시즌 개인 시상식 11대 부문 완전 가이드","category":"기록 및 시상식","excerpt":"정규 24주 리그 종료 후 거행되는 MVP, 신인왕, 리더상 및 8대 매력상의 정밀 선정 기준"},{"slug":"records/standings","title":"정규 리그 순위 산정 및 타이브레이커","category":"기록 및 시상식","excerpt":"정규 585경기 승점, 특별전 승점 증감, 승점 동률 단판 결정전 및 포스트시즌 시드 배정"},{"slug":"season/offseason","title":"비시즌 1주 진행 (7일 압축 스토브리그)","category":"게임 진행 및 일정","excerpt":"시즌 결산, 신규 70명 유입, 원소속 우선 재계약, 3R 통합 드래프트, FA 시장 요일별 진행 가이드"},{"slug":"season/structure","title":"시즌 30주 구조 및 날짜 체계","category":"게임 진행 및 일정","excerpt":"시즌 준비 1주, 정규 전반기 12주, 중간 정비 1주, 정규 후반기 12주, 포스트시즌 3주, 비시즌 1주 (총 210일)"},{"slug":"season/tiebreaker","title":"정규 순위 동률 단판 결정전","category":"게임 진행 및 일정","excerpt":"2026-10-27 개정 확정된 무작위 콘텐츠 단판 순위 결정전 규칙 및 피로 페널티 면제"}]}}],["$","section",null,{"className":"mt-10 pt-5 border-t border-[#DDD8E6]","children":[["$","div",null,{"className":"flex items-center gap-1.5 font-bold text-xs sm:text-sm text-[#1F192C] mb-3","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4 text-[#58307E]","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"관련 문서"}]]}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs","children":[["$","$L7","season/structure",{"href":"/wiki/season/structure","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"시즌 30주 구조 및 날짜 체계"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"시즌 준비 1주, 정규 전반기 12주, 중간 정비 1주, 정규 후반기 12주, 포스트시즌 3주, 비시즌 1주 (총 210일)"}]]}],["$","$L7","records/season-awards",{"href":"/wiki/records/season-awards","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"시즌 개인 시상식 11대 부문 완전 가이드"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"정규 24주 리그 종료 후 거행되는 MVP, 신인왕, 리더상 및 8대 매력상의 정밀 선정 기준"}]]}],["$","$L7","season/tiebreaker",{"href":"/wiki/season/tiebreaker","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"정규 순위 동률 단판 결정전"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"2026-10-27 개정 확정된 무작위 콘텐츠 단판 순위 결정전 규칙 및 피로 페널티 면제"}]]}]]}]]}],["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","$L7",null,{"href":"/wiki/season/regular-league","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-left w-4 h-4 flex-shrink-0","children":[["$","path","1wnfg3",{"d":"m15 18-6-6 6-6"}],"$undefined"]}],["$","div",null,{"className":"text-left truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"이전 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"정규 리그 585경기 대진 시스템"}]]}]]}],["$","div",null,{}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"포스트시즌 3주 (가을 무대) — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"상위 4개 기획사의 3판 2선승제 토너먼트, 금요일 3차전 1·2군 특별 교체 및 챔피언 트로피"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"포스트시즌 3주 (가을 무대) — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"상위 4개 기획사의 3판 2선승제 토너먼트, 금요일 3차전 1·2군 특별 교체 및 챔피언 트로피"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"포스트시즌 3주 (가을 무대) — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"상위 4개 기획사의 3판 2선승제 토너먼트, 금요일 3차전 1·2군 특별 교체 및 챔피언 트로피"}]]
+1:null

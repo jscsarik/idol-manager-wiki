@@ -1,0 +1,234 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","beginner/step-12-offseason-next-season","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","beginner/step-12-offseason-next-season","c"],{"children":["__PAGE__?{\"slug\":[\"beginner\",\"step-12-offseason-next-season\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","beginner/step-12-offseason-next-season","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:T123f,
+> **게임 플레이 순서 가이드 — STEP 12 / 12**
+
+## 1. 비시즌 1주(7일 압축) 요일별 핵심 일정
+
+포스트시즌 결승전(한국시리즈)과 11대 공식 시상식(우승 반지 수여 포함)이 끝나면 다음 시즌의 전력을 재구축하는 **비시즌 1주(스토브리그, 7일간)**가 시작됩니다. (비시즌 시작과 동시에 선수단의 부상과 피로도는 전면 초기화됩니다.)
+
+| 요일 | 주요 업무 및 시스템 이벤트 |
+|---|---|
+| **월요일 (1일차)** | **시즌 결산 & 신규 70명 공개**: **시즌 종료 보너스 10억 원 지급**, **신규 유망주 70명 풀 공개**, 예약 트레이드 처리 |
+| **화요일 (2일차)** | **원소속 우선 재계약 · 데뷔 · 방출**: 계약 만료 선수에 대한 원소속 우선 재계약, 17세 이상 연습생 프로 데뷔, 불필요 로스터 방출 정리 |
+| **수요일 (3일차)** | **매년 통합 3라운드 드래프트**: 전 시즌 정규 리그 순위 역순 스네이크 방식으로 신인 및 FA 최대 30명 선발 (지명 즉시 계약 완료 후 다음 턴 진행) |
+| **목요일 (4일차)** | **FA 시장 개장 & 미지명 연습생 신청**: 드래프트 미지명 성인 FA 대상 입찰 개장, 14-16세 미지명 연습생 자유계약 신청 |
+| **금요일 (5일차)** | **FA 입찰 마감**: 공개 경쟁 입찰 마감 |
+| **토-일요일 (6-7일차)** | **FA 낙찰 확정 & 로스터 최종 정리**: 최종 낙찰 계약 및 프로 정원(최대 16명) 확인 후 **차기 시즌 개막 준비 완료** |
+
+---
+
+## 2. 신규 70명 유입과 매년 3라운드 드래프트
+
+* **신규 70명의 구성**:
+  * 만 14-16세와 만 17세 이상 유망주로 구성된 70명의 후보가 공개되며, 21세 이하 후보 중 **2명의 숨겨진 특별 유망주**가 무작위로 배정됩니다. (정체는 플레이어와 AI 모두 알 수 없음)
+* **매년 3라운드 통합 드래프트 (역순 스네이크)**:
+  * 1라운드: 전 시즌 10위(꼴찌 팀)부터 1위 순으로 지명
+  * 2라운드: 전 시즌 1위부터 10위 순으로 지명
+  * 3라운드: 전 시즌 10위부터 1위 순으로 지명
+  * *하위권 팀이 1순위 지명권을 행사하여 전력을 단숨에 보강할 수 있는 기회입니다.*
+* **지명자 계약 규정**:
+  * 만 14-16세 신규 지명자: 별도 협상 없이 **연봉 3,000만 원 드래프트 연습생으로 자동 입단**
+  * 만 17세 이상 및 기존 FA 지명자: 프로 등록 시 시장연봉의 85%(최소 3,000만 원), 성인 연습생 등록 시 연 3,000만 원(수락 확률 75-95%)으로 최대 3회 협상
+
+---
+
+## 3. 연습생 프로 데뷔 및 은퇴 규정
+
+* **연습생 프로 데뷔**:
+  * 만 17세 이상의 연습생 중 기량이 성장한 선수를 2군 프로로 승격시킵니다. (비시즌 화요일, 목-일요일 및 중간 정비 주간 활용 가능)
+  * 데뷔 연봉은 **1시즌 계약 3,000만 원**, **2시즌 계약 3,400만 원**으로 고정됩니다.
+* **선수 은퇴 규정**:
+  * 소속 없이 2년 연속으로 드래프트 미지명 및 미계약 상태로 남은 선수는 자동으로 은퇴합니다.
+  * 만 33세 이상의 선수가 계약 해지되거나 계약 만료 후 재계약에 실패하면 즉시 은퇴합니다. (정상적으로 계약을 갱신 중이라면 33세가 넘어도 현역 활동이 가능합니다.)
+
+---
+
+## 4. 매년 반복되는 30주 시즌 순환
+
+첫 시즌의 '16라운드 창단 드래프트'와 '창단 전용 7일'은 최초 1회만 진행됩니다. 두 번째 시즌부터는 영구히 다음 30주(210일) 흐름으로 순환합니다:
+
+> **[ 매 시즌 순환 주기 (총 30주 = 210일) ]**
+> **시즌 준비 1주 (로스터 정비)** → **정규 전반기 12주 (경기 & 12주차 나이 +1)** → **중간 정비 1주 (부상·피로 초기화 & 금요일 FA)** → **정규 후반기 12주 (경기 & 24주차 나이 +1)** → **포스트시즌 3주 (가을 토너먼트 & 우승 반지)** → **비시즌 1주 (7일 압축 스토브리그)**
+
+이제 여러분은 IDOL Manager의 모든 규칙과 진행 순서를 완벽히 마스터하셨습니다. 세부적인 확률이나 수식이 궁금할 때는 언제든 위키 백과사전의 문서를 검색(Ctrl+K)하여 확인하세요!
+
+---
+
+## 5. 관련 문서
+
+* [[season/offseason|비시즌 1주(7일 압축) 요일별 절차 매뉴얼]]
+* [[draft/annual-draft|매년 3라운드 통합 드래프트 규정]]
+* [[draft/new-idols|신규 유입 70명 인물 풀 생성 원리]]
+* [[draft/release-retire|베테랑 선수의 은퇴 및 명예의 전당]]
+c:T123f,
+> **게임 플레이 순서 가이드 — STEP 12 / 12**
+
+## 1. 비시즌 1주(7일 압축) 요일별 핵심 일정
+
+포스트시즌 결승전(한국시리즈)과 11대 공식 시상식(우승 반지 수여 포함)이 끝나면 다음 시즌의 전력을 재구축하는 **비시즌 1주(스토브리그, 7일간)**가 시작됩니다. (비시즌 시작과 동시에 선수단의 부상과 피로도는 전면 초기화됩니다.)
+
+| 요일 | 주요 업무 및 시스템 이벤트 |
+|---|---|
+| **월요일 (1일차)** | **시즌 결산 & 신규 70명 공개**: **시즌 종료 보너스 10억 원 지급**, **신규 유망주 70명 풀 공개**, 예약 트레이드 처리 |
+| **화요일 (2일차)** | **원소속 우선 재계약 · 데뷔 · 방출**: 계약 만료 선수에 대한 원소속 우선 재계약, 17세 이상 연습생 프로 데뷔, 불필요 로스터 방출 정리 |
+| **수요일 (3일차)** | **매년 통합 3라운드 드래프트**: 전 시즌 정규 리그 순위 역순 스네이크 방식으로 신인 및 FA 최대 30명 선발 (지명 즉시 계약 완료 후 다음 턴 진행) |
+| **목요일 (4일차)** | **FA 시장 개장 & 미지명 연습생 신청**: 드래프트 미지명 성인 FA 대상 입찰 개장, 14-16세 미지명 연습생 자유계약 신청 |
+| **금요일 (5일차)** | **FA 입찰 마감**: 공개 경쟁 입찰 마감 |
+| **토-일요일 (6-7일차)** | **FA 낙찰 확정 & 로스터 최종 정리**: 최종 낙찰 계약 및 프로 정원(최대 16명) 확인 후 **차기 시즌 개막 준비 완료** |
+
+---
+
+## 2. 신규 70명 유입과 매년 3라운드 드래프트
+
+* **신규 70명의 구성**:
+  * 만 14-16세와 만 17세 이상 유망주로 구성된 70명의 후보가 공개되며, 21세 이하 후보 중 **2명의 숨겨진 특별 유망주**가 무작위로 배정됩니다. (정체는 플레이어와 AI 모두 알 수 없음)
+* **매년 3라운드 통합 드래프트 (역순 스네이크)**:
+  * 1라운드: 전 시즌 10위(꼴찌 팀)부터 1위 순으로 지명
+  * 2라운드: 전 시즌 1위부터 10위 순으로 지명
+  * 3라운드: 전 시즌 10위부터 1위 순으로 지명
+  * *하위권 팀이 1순위 지명권을 행사하여 전력을 단숨에 보강할 수 있는 기회입니다.*
+* **지명자 계약 규정**:
+  * 만 14-16세 신규 지명자: 별도 협상 없이 **연봉 3,000만 원 드래프트 연습생으로 자동 입단**
+  * 만 17세 이상 및 기존 FA 지명자: 프로 등록 시 시장연봉의 85%(최소 3,000만 원), 성인 연습생 등록 시 연 3,000만 원(수락 확률 75-95%)으로 최대 3회 협상
+
+---
+
+## 3. 연습생 프로 데뷔 및 은퇴 규정
+
+* **연습생 프로 데뷔**:
+  * 만 17세 이상의 연습생 중 기량이 성장한 선수를 2군 프로로 승격시킵니다. (비시즌 화요일, 목-일요일 및 중간 정비 주간 활용 가능)
+  * 데뷔 연봉은 **1시즌 계약 3,000만 원**, **2시즌 계약 3,400만 원**으로 고정됩니다.
+* **선수 은퇴 규정**:
+  * 소속 없이 2년 연속으로 드래프트 미지명 및 미계약 상태로 남은 선수는 자동으로 은퇴합니다.
+  * 만 33세 이상의 선수가 계약 해지되거나 계약 만료 후 재계약에 실패하면 즉시 은퇴합니다. (정상적으로 계약을 갱신 중이라면 33세가 넘어도 현역 활동이 가능합니다.)
+
+---
+
+## 4. 매년 반복되는 30주 시즌 순환
+
+첫 시즌의 '16라운드 창단 드래프트'와 '창단 전용 7일'은 최초 1회만 진행됩니다. 두 번째 시즌부터는 영구히 다음 30주(210일) 흐름으로 순환합니다:
+
+> **[ 매 시즌 순환 주기 (총 30주 = 210일) ]**
+> **시즌 준비 1주 (로스터 정비)** → **정규 전반기 12주 (경기 & 12주차 나이 +1)** → **중간 정비 1주 (부상·피로 초기화 & 금요일 FA)** → **정규 후반기 12주 (경기 & 24주차 나이 +1)** → **포스트시즌 3주 (가을 토너먼트 & 우승 반지)** → **비시즌 1주 (7일 압축 스토브리그)**
+
+이제 여러분은 IDOL Manager의 모든 규칙과 진행 순서를 완벽히 마스터하셨습니다. 세부적인 확률이나 수식이 궁금할 때는 언제든 위키 백과사전의 문서를 검색(Ctrl+K)하여 확인하세요!
+
+---
+
+## 5. 관련 문서
+
+* [[season/offseason|비시즌 1주(7일 압축) 요일별 절차 매뉴얼]]
+* [[draft/annual-draft|매년 3라운드 통합 드래프트 규정]]
+* [[draft/new-idols|신규 유입 70명 인물 풀 생성 원리]]
+* [[draft/release-retire|베테랑 선수의 은퇴 및 명예의 전당]]
+d:T2633,<blockquote class="wiki-quote border-l-4 border-brand-500 bg-brand-50/40 px-4 py-3 rounded-r-md my-4 italic text-wiki-text">
+<p><strong>게임 플레이 순서 가이드 — STEP 12 / 12</strong></p>
+</blockquote>
+<h2 id="비시즌-1주7일-압축-요일별-핵심-일정" class="wiki-heading group relative scroll-mt-24"><a href="#비시즌-1주7일-압축-요일별-핵심-일정" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>비시즌 1주(7일 압축) 요일별 핵심 일정</h2>
+<p><a href="/wiki/season/postseason" class="wiki-auto-link">포스트시즌</a> 결승전(한국시리즈)과 11대 공식 시상식(우승 반지 수여 포함)이 끝나면 다음 시즌의 전력을 재구축하는 **<a href="/wiki/season/offseason" class="wiki-auto-link">비시즌</a> 1주(<a href="/wiki/season/offseason" class="wiki-auto-link">스토브리그</a>, 7일간)**가 시작됩니다. (<a href="/wiki/season/offseason" class="wiki-auto-link">비시즌</a> 시작과 동시에 선수단의 부상과 피로도는 전면 초기화됩니다.)</p>
+<div class="wiki-table-container overflow-x-auto my-6 rounded-lg border border-wiki-border bg-white shadow-xs"><table class="wiki-table min-w-full divide-y divide-wiki-border text-sm">
+<thead>
+<tr>
+<th>요일</th>
+<th>주요 업무 및 시스템 이벤트</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>월요일 (1일차)</strong></td>
+<td><strong>시즌 결산 &#x26; 신규 70명 공개</strong>: <strong><a href="/wiki/management/finance" class="wiki-auto-link">시즌 종료 보너스</a> 10억 원 지급</strong>, <strong>신규 유망주 70명 풀 공개</strong>, 예약 <a href="/wiki/draft/trade" class="wiki-auto-link">트레이드</a> 처리</td>
+</tr>
+<tr>
+<td><strong>화요일 (2일차)</strong></td>
+<td><strong>원소속 우선 <a href="/wiki/draft/contracts" class="wiki-auto-link">재계약</a> · 데뷔 · <a href="/wiki/draft/release-retire" class="wiki-auto-link">방출</a></strong>: 계약 만료 선수에 대한 원소속 우선 <a href="/wiki/draft/contracts" class="wiki-auto-link">재계약</a>, 17세 이상 <a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생</a> <a href="/wiki/season/offseason" class="wiki-auto-link">프로 데뷔</a>, 불필요 로스터 <a href="/wiki/draft/release-retire" class="wiki-auto-link">방출</a> 정리</td>
+</tr>
+<tr>
+<td><strong>수요일 (3일차)</strong></td>
+<td><strong>매년 통합 3라운드 드래프트</strong>: 전 시즌 <a href="/wiki/season/regular-league" class="wiki-auto-link">정규 리그</a> 순위 역순 스네이크 방식으로 신인 및 <a href="/wiki/draft/fa-market" class="wiki-auto-link">FA</a> 최대 30명 선발 (지명 즉시 계약 완료 후 다음 턴 진행)</td>
+</tr>
+<tr>
+<td><strong>목요일 (4일차)</strong></td>
+<td><strong><a href="/wiki/draft/fa-market" class="wiki-auto-link">FA 시장</a> 개장 &#x26; 미지명 <a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생</a> 신청</strong>: 드래프트 미지명 성인 <a href="/wiki/draft/fa-market" class="wiki-auto-link">FA</a> 대상 입찰 개장, 14-16세 미지명 <a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생 자유계약</a> 신청</td>
+</tr>
+<tr>
+<td><strong>금요일 (5일차)</strong></td>
+<td><strong>FA 입찰 마감</strong>: 공개 경쟁 입찰 마감</td>
+</tr>
+<tr>
+<td><strong>토-일요일 (6-7일차)</strong></td>
+<td><strong>FA 낙찰 확정 &#x26; 로스터 최종 정리</strong>: 최종 낙찰 계약 및 프로 정원(최대 16명) 확인 후 <strong>차기 시즌 개막 준비 완료</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="신규-70명-유입과-매년-3라운드-드래프트" class="wiki-heading group relative scroll-mt-24"><a href="#신규-70명-유입과-매년-3라운드-드래프트" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>신규 70명 유입과 매년 3라운드 드래프트</h2>
+<ul>
+<li><strong>신규 70명의 구성</strong>:
+<ul>
+<li>만 14-16세와 만 17세 이상 유망주로 구성된 70명의 후보가 공개되며, 21세 이하 후보 중 <strong>2명의 숨겨진 <a href="/wiki/draft/new-idols" class="wiki-auto-link">특별 유망주</a></strong>가 무작위로 배정됩니다. (정체는 플레이어와 AI 모두 알 수 없음)</li>
+</ul>
+</li>
+<li><strong>매년 3라운드 <a href="/wiki/draft/annual-draft" class="wiki-auto-link">통합 드래프트</a> (역순 스네이크)</strong>:
+<ul>
+<li>1라운드: 전 시즌 10위(꼴찌 팀)부터 1위 순으로 지명</li>
+<li>2라운드: 전 시즌 1위부터 10위 순으로 지명</li>
+<li>3라운드: 전 시즌 10위부터 1위 순으로 지명</li>
+<li><em>하위권 팀이 1순위 지명권을 행사하여 전력을 단숨에 보강할 수 있는 기회입니다.</em></li>
+</ul>
+</li>
+<li><strong>지명자 계약 규정</strong>:
+<ul>
+<li>만 14-16세 신규 지명자: 별도 협상 없이 <strong>연봉 3,000만 원 드래프트 연습생으로 자동 입단</strong></li>
+<li>만 17세 이상 및 기존 FA 지명자: 프로 등록 시 시장연봉의 85%(최소 3,000만 원), 성인 연습생 등록 시 연 3,000만 원(수락 확률 75-95%)으로 최대 3회 협상</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="연습생-프로-데뷔-및-은퇴-규정" class="wiki-heading group relative scroll-mt-24"><a href="#연습생-프로-데뷔-및-은퇴-규정" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>연습생 프로 데뷔 및 은퇴 규정</h2>
+<ul>
+<li><strong>연습생 <a href="/wiki/season/offseason" class="wiki-auto-link">프로 데뷔</a></strong>:
+<ul>
+<li>만 17세 이상의 연습생 중 기량이 성장한 선수를 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 프로로 승격시킵니다. (비시즌 화요일, 목-일요일 및 중간 정비 주간 활용 가능)</li>
+<li>데뷔 연봉은 <strong>1시즌 계약 3,000만 원</strong>, <strong>2시즌 계약 3,400만 원</strong>으로 고정됩니다.</li>
+</ul>
+</li>
+<li><strong>선수 <a href="/wiki/draft/release-retire" class="wiki-auto-link">은퇴</a> 규정</strong>:
+<ul>
+<li>소속 없이 2년 연속으로 드래프트 미지명 및 미계약 상태로 남은 선수는 자동으로 은퇴합니다.</li>
+<li>만 33세 이상의 선수가 계약 해지되거나 계약 만료 후 재계약에 실패하면 즉시 은퇴합니다. (정상적으로 계약을 갱신 중이라면 33세가 넘어도 현역 활동이 가능합니다.)</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="매년-반복되는-30주-시즌-순환" class="wiki-heading group relative scroll-mt-24"><a href="#매년-반복되는-30주-시즌-순환" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">4.</span>매년 반복되는 30주 시즌 순환</h2>
+<p>첫 시즌의 '16라운드 <a href="/wiki/draft/founding-draft" class="wiki-auto-link">창단 드래프트</a>'와 '창단 전용 7일'은 최초 1회만 진행됩니다. 두 번째 시즌부터는 영구히 다음 30주(210일) 흐름으로 순환합니다:</p>
+<blockquote class="wiki-quote border-l-4 border-brand-500 bg-brand-50/40 px-4 py-3 rounded-r-md my-4 italic text-wiki-text">
+<p><strong>[ 매 시즌 순환 주기 (총 30주 = 210일) ]</strong>
+<strong>시즌 준비 1주 (로스터 정비)</strong> → <strong>정규 전반기 12주 (경기 &#x26; 12주차 나이 +1)</strong> → <strong>중간 정비 1주 (<a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">부상</a>·<a href="/wiki/idols/fatigue-injury" class="wiki-auto-link">피로</a> 초기화 &#x26; 금요일 FA)</strong> → <strong>정규 후반기 12주 (경기 &#x26; 24주차 나이 +1)</strong> → <strong><a href="/wiki/season/postseason" class="wiki-auto-link">포스트시즌</a> 3주 (가을 토너먼트 &#x26; 우승 반지)</strong> → <strong>비시즌 1주 (7일 압축 <a href="/wiki/season/offseason" class="wiki-auto-link">스토브리그</a>)</strong></p>
+</blockquote>
+<p>이제 여러분은 IDOL Manager의 모든 규칙과 진행 순서를 완벽히 마스터하셨습니다. 세부적인 확률이나 수식이 궁금할 때는 언제든 위키 백과사전의 문서를 검색(Ctrl+K)하여 확인하세요!</p>
+<hr>
+<h2 id="관련-문서" class="wiki-heading group relative scroll-mt-24"><a href="#관련-문서" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">5.</span>관련 문서</h2>
+<ul>
+<li><a href="/wiki/season/offseason">비시즌 1주(7일 압축) 요일별 절차 매뉴얼</a></li>
+<li><a href="/wiki/draft/annual-draft">매년 3라운드 통합 드래프트 규정</a></li>
+<li><a href="/wiki/draft/new-idols">신규 유입 70명 인물 풀 생성 원리</a></li>
+<li><a href="/wiki/draft/release-retire">베테랑 선수의 은퇴 및 명예의 전당</a></li>
+</ul>
+10:{"id":"비시즌-1주7일-압축-요일별-핵심-일정","text":"비시즌 1주(7일 압축) 요일별 핵심 일정","level":2,"number":"1."}
+11:{"id":"신규-70명-유입과-매년-3라운드-드래프트","text":"신규 70명 유입과 매년 3라운드 드래프트","level":2,"number":"2."}
+12:{"id":"연습생-프로-데뷔-및-은퇴-규정","text":"연습생 프로 데뷔 및 은퇴 규정","level":2,"number":"3."}
+13:{"id":"매년-반복되는-30주-시즌-순환","text":"매년 반복되는 30주 시즌 순환","level":2,"number":"4."}
+14:{"id":"관련-문서","text":"관련 문서","level":2,"number":"5."}
+f:["$10","$11","$12","$13","$14"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-beginner","className":"text-[#553C9A] hover:underline font-medium","children":"처음 시작하기"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-12-07"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"처음 시작하기"}],["$","$L7",null,{"href":"/","className":"text-xs text-[#553C9A] hover:underline ml-auto font-medium","children":"가이드 전체 목록"}]]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"12. 비시즌과 다음 시즌 준비"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"비시즌 1주(7일 압축 일정) 동안의 우선 재계약, 70명 신규 유입, 매년 3라운드 통합 드래프트, FA 시장 및 30주 시즌 순환 구조"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","입문",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","입문"]}],["$","span","비시즌",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","비시즌"]}],["$","span","재계약",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","재계약"]}],["$","span","통합드래프트",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","통합드래프트"]}],["$","span","신규유입",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","신규유입"]}],["$","span","30주시즌",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","30주시즌"]}],["$","span","STEP12",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","STEP12"]}]]]}]]}],["$","$La",null,{"doc":{"title":"12. 비시즌과 다음 시즌 준비","description":"비시즌 1주(7일 압축 일정) 동안의 우선 재계약, 70명 신규 유입, 매년 3라운드 통합 드래프트, FA 시장 및 30주 시즌 순환 구조","category":"처음 시작하기","categoryId":"beginner","tags":["입문","비시즌","재계약","통합드래프트","신규유입","30주시즌","STEP12"],"updatedAt":"2026-12-07","status":"confirmed","infobox":"$undefined","related":[],"slug":"beginner/step-12-offseason-next-season","path":"/wiki/beginner/step-12-offseason-next-season","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"비시즌-1주7일-압축-요일별-핵심-일정","text":"비시즌 1주(7일 압축) 요일별 핵심 일정","level":2,"number":"1."},{"id":"신규-70명-유입과-매년-3라운드-드래프트","text":"신규 70명 유입과 매년 3라운드 드래프트","level":2,"number":"2."},{"id":"연습생-프로-데뷔-및-은퇴-규정","text":"연습생 프로 데뷔 및 은퇴 규정","level":2,"number":"3."},{"id":"매년-반복되는-30주-시즌-순환","text":"매년 반복되는 30주 시즌 순환","level":2,"number":"4."},{"id":"관련-문서","text":"관련 문서","level":2,"number":"5."}],"backlinks":[]}}],false,["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","div",null,{}],["$","$L7",null,{"href":"/wiki/beginner/step-11-postseason-and-awards","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%] ml-auto","children":[["$","div",null,{"className":"text-right truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"다음 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"11. 정규 시즌 종료와 포스트시즌"}]]}],["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-right w-4 h-4 flex-shrink-0","children":[["$","path","mthhwq",{"d":"m9 18 6-6-6-6"}],"$undefined"]}]]}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"12. 비시즌과 다음 시즌 준비 — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"비시즌 1주(7일 압축 일정) 동안의 우선 재계약, 70명 신규 유입, 매년 3라운드 통합 드래프트, FA 시장 및 30주 시즌 순환 구조"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"12. 비시즌과 다음 시즌 준비 — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"비시즌 1주(7일 압축 일정) 동안의 우선 재계약, 70명 신규 유입, 매년 3라운드 통합 드래프트, FA 시장 및 30주 시즌 순환 구조"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"12. 비시즌과 다음 시즌 준비 — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"비시즌 1주(7일 압축 일정) 동안의 우선 재계약, 70명 신규 유입, 매년 3라운드 통합 드래프트, FA 시장 및 30주 시즌 순환 구조"}]]
+1:null

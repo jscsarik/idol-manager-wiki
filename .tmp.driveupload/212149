@@ -1,0 +1,120 @@
+3:I[4707,[],""]
+5:I[6423,[],""]
+6:I[9023,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","185","static/chunks/app/layout-b14a90560d14d802.js"],"ClientLayoutWrapper"]
+7:I[2972,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],""]
+4:["slug","management/salary","c"]
+0:["l9IB4y_5j-WriFPYUaQtC",[[["",{"children":["wiki",{"children":[["slug","management/salary","c"],{"children":["__PAGE__?{\"slug\":[\"management\",\"salary\"]}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["wiki",{"children":[["slug","management/salary","c"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","wiki","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/79bec044026dcd8b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"ko","children":["$","body",null,{"className":"min-h-screen flex flex-col bg-wiki-bg text-wiki-text antialiased","children":["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-[60vh] flex items-center justify-center px-4 py-16","children":["$","div",null,{"className":"max-w-md w-full bg-white rounded-3xl border border-wiki-border p-8 text-center shadow-sm space-y-4","children":[["$","div",null,{"className":"w-14 h-14 mx-auto rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-help w-8 h-8","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","1u773s",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-1","children":[["$","span",null,{"className":"text-xs font-bold text-brand-600 uppercase tracking-wider","children":"Document Not Found"}],["$","h1",null,{"className":"text-xl font-extrabold text-wiki-text","children":"아직 작성되지 않은 문서입니다"}],["$","p",null,{"className":"text-xs text-wiki-secondary leading-relaxed","children":"요청하신 문서는 아직 위키에 작성되지 않았거나, 경로가 변경되었을 수 있습니다. 위키 대문으로 이동하거나 검색을 통해 다른 문서를 찾아보세요."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row gap-2 justify-center","children":[["$","$L7",null,{"href":"/","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold shadow-xs transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house w-4 h-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"위키 홈으로"}]]}],["$","$L7",null,{"href":"/wiki","className":"inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-wiki-bg hover:bg-brand-50 text-wiki-text text-xs font-semibold border border-wiki-border transition-colors","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"전체 문서 색인"}]]}]]}]]}]}],"notFoundStyles":[]}]}]}]}]],null],null],["$L8",null]]]]
+9:I[7992,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","124","static/chunks/app/wiki/page-568219d1b6cd6a70.js"],"Sidebar"]
+a:I[4668,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"DocViewer"]
+e:I[7665,["972","static/chunks/972-ba17b6e8539fc866.js","992","static/chunks/992-496d29b6e69bfd2b.js","727","static/chunks/app/wiki/%5B...slug%5D/page-3c8a5cfd70a4cbb1.js"],"TableOfContents"]
+b:Ta22,
+## 1. 정규 급여 6회 분할 지급 체계
+
+아이돌의 계약 연봉은 연말에 한꺼번에 나가는 것이 아니라, 정규 시즌 동안 **4주 주기마다 총 6회**에 걸쳐 균등 분할 지급됩니다.
+
+- **급여 지급일**: 정규 시즌 **4주차, 8주차, 12주차, 16주차, 20주차, 24주차** 일요일 활동 마감 직후.
+- **1회 기본 급여**: **시즌 계약 연봉 ÷ 6** (만 원 단위 반올림).
+
+## 2. 출전 실적에 따른 인센티브 (+10% / -10%)
+
+구단과 선수의 계약에는 현실적인 실적 연동 인센티브가 포함되어 있습니다. 직전 4주 동안 선수가 어디에 주로 머물렀는지에 따라 지급액이 변동됩니다.
+
+| 조건 | 급여 변동폭 | 상세 설명 |
+| :--- | :--- | :--- |
+| **4주 중 1군 활동 3주 이상** | **+10% 보너스** | 험난한 실전 무대를 소화한 에이스에게 주어지는 수당 가산 |
+| **4주 중 2군 체류 3주 이상** | **-10% 감액** | 실전에 나서지 않고 2군에 머문 기간에 대한 기본급 감액 |
+| **1군 2주 / 2군 2주** | **정액 (변동 없음)** | 기준 급여(1/6) 그대로 100% 지급 |
+
+- **부상자의 처리**: 부상으로 인해 강제로 2군에 내려간 주차는 '2군 주차'로 정상 집계됩니다. 단, 이미 전반부에 1군 3주를 채워 얻은 보너스 권리는 취소되지 않습니다.
+- **기본 급여 반올림 오차 보정**: 마지막 6회차 급여 지급 시, 1-5회차의 만 원 단위 반올림으로 인해 발생할 수 있는 1회 기본 급여(연봉 ÷ 6)의 미세한 단수 오차를 보정합니다. (※ 이 보정은 순수 나눗셈 반올림 오차를 맞추는 장치이며, 선수가 실적에 따라 정당하게 획득한 +10% 출전 보너스나 -10% 2군 감액 인센티브를 무효화하는 것이 아닙니다.)
+
+## 3. 고정 운영비 및 훈련비 지출
+
+급여 외에 구단이 매주 지출하는 필수 운영 비용입니다.
+
+- **연습생 주간 관리비**: 기획사에 소속된 연습생 1인당 **매주 10만 원**이 자동 차감됩니다 (숙소, 식비 등).
+- **2군 기본 훈련비**: 2군 프로 선수 1인당 **매주 10만 원**의 코칭 비용이 발생합니다.
+- **선택적 2군 집중 훈련비**: 특정 선수의 스탯을 집중 육성하기 위해 지정을 켜둔 경우, 선수당 **매주 15만 원**이 추가로 지출됩니다.
+- **드래프트 연습생 연봉**: 드래프트에서 지명되어 입단한 유급 연습생의 경우 시즌당 1,000만 원의 기본 연봉이 발생합니다.
+c:Ta22,
+## 1. 정규 급여 6회 분할 지급 체계
+
+아이돌의 계약 연봉은 연말에 한꺼번에 나가는 것이 아니라, 정규 시즌 동안 **4주 주기마다 총 6회**에 걸쳐 균등 분할 지급됩니다.
+
+- **급여 지급일**: 정규 시즌 **4주차, 8주차, 12주차, 16주차, 20주차, 24주차** 일요일 활동 마감 직후.
+- **1회 기본 급여**: **시즌 계약 연봉 ÷ 6** (만 원 단위 반올림).
+
+## 2. 출전 실적에 따른 인센티브 (+10% / -10%)
+
+구단과 선수의 계약에는 현실적인 실적 연동 인센티브가 포함되어 있습니다. 직전 4주 동안 선수가 어디에 주로 머물렀는지에 따라 지급액이 변동됩니다.
+
+| 조건 | 급여 변동폭 | 상세 설명 |
+| :--- | :--- | :--- |
+| **4주 중 1군 활동 3주 이상** | **+10% 보너스** | 험난한 실전 무대를 소화한 에이스에게 주어지는 수당 가산 |
+| **4주 중 2군 체류 3주 이상** | **-10% 감액** | 실전에 나서지 않고 2군에 머문 기간에 대한 기본급 감액 |
+| **1군 2주 / 2군 2주** | **정액 (변동 없음)** | 기준 급여(1/6) 그대로 100% 지급 |
+
+- **부상자의 처리**: 부상으로 인해 강제로 2군에 내려간 주차는 '2군 주차'로 정상 집계됩니다. 단, 이미 전반부에 1군 3주를 채워 얻은 보너스 권리는 취소되지 않습니다.
+- **기본 급여 반올림 오차 보정**: 마지막 6회차 급여 지급 시, 1-5회차의 만 원 단위 반올림으로 인해 발생할 수 있는 1회 기본 급여(연봉 ÷ 6)의 미세한 단수 오차를 보정합니다. (※ 이 보정은 순수 나눗셈 반올림 오차를 맞추는 장치이며, 선수가 실적에 따라 정당하게 획득한 +10% 출전 보너스나 -10% 2군 감액 인센티브를 무효화하는 것이 아닙니다.)
+
+## 3. 고정 운영비 및 훈련비 지출
+
+급여 외에 구단이 매주 지출하는 필수 운영 비용입니다.
+
+- **연습생 주간 관리비**: 기획사에 소속된 연습생 1인당 **매주 10만 원**이 자동 차감됩니다 (숙소, 식비 등).
+- **2군 기본 훈련비**: 2군 프로 선수 1인당 **매주 10만 원**의 코칭 비용이 발생합니다.
+- **선택적 2군 집중 훈련비**: 특정 선수의 스탯을 집중 육성하기 위해 지정을 켜둔 경우, 선수당 **매주 15만 원**이 추가로 지출됩니다.
+- **드래프트 연습생 연봉**: 드래프트에서 지명되어 입단한 유급 연습생의 경우 시즌당 1,000만 원의 기본 연봉이 발생합니다.
+d:T13d2,<h2 id="정규-급여-6회-분할-지급-체계" class="wiki-heading group relative scroll-mt-24"><a href="#정규-급여-6회-분할-지급-체계" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">1.</span>정규 급여 6회 분할 지급 체계</h2>
+<p>아이돌의 계약 연봉은 연말에 한꺼번에 나가는 것이 아니라, 정규 시즌 동안 <strong>4주 주기마다 총 6회</strong>에 걸쳐 균등 분할 지급됩니다.</p>
+<ul>
+<li><strong>급여 지급일</strong>: 정규 시즌 <strong>4주차, 8주차, 12주차, 16주차, 20주차, 24주차</strong> 일요일 활동 마감 직후.</li>
+<li><strong>1회 기본 급여</strong>: <strong>시즌 계약 연봉 ÷ 6</strong> (만 원 단위 반올림).</li>
+</ul>
+<h2 id="출전-실적에-따른-인센티브-10--10" class="wiki-heading group relative scroll-mt-24"><a href="#출전-실적에-따른-인센티브-10--10" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">2.</span>출전 실적에 따른 인센티브 (+10% / -10%)</h2>
+<p>구단과 선수의 계약에는 현실적인 실적 연동 인센티브가 포함되어 있습니다. 직전 4주 동안 선수가 어디에 주로 머물렀는지에 따라 지급액이 변동됩니다.</p>
+<div class="wiki-table-container overflow-x-auto my-6 rounded-lg border border-wiki-border bg-white shadow-xs"><table class="wiki-table min-w-full divide-y divide-wiki-border text-sm">
+<thead>
+<tr>
+<th align="left">조건</th>
+<th align="left">급여 변동폭</th>
+<th align="left">상세 설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>4주 중 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> 활동 3주 이상</strong></td>
+<td align="left"><strong>+10% 보너스</strong></td>
+<td align="left">험난한 실전 무대를 소화한 에이스에게 주어지는 수당 가산</td>
+</tr>
+<tr>
+<td align="left"><strong>4주 중 <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 체류 3주 이상</strong></td>
+<td align="left"><strong>-10% 감액</strong></td>
+<td align="left">실전에 나서지 않고 2군에 머문 기간에 대한 기본급 감액</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="/wiki/idols/squad-tiers" class="wiki-auto-link">1군</a> 2주 / <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군</a> 2주</strong></td>
+<td align="left"><strong>정액 (변동 없음)</strong></td>
+<td align="left">기준 급여(1/6) 그대로 100% 지급</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>부상자의 처리</strong>: 부상으로 인해 강제로 2군에 내려간 주차는 '2군 주차'로 정상 집계됩니다. 단, 이미 전반부에 1군 3주를 채워 얻은 보너스 권리는 취소되지 않습니다.</li>
+<li><strong>기본 급여 반올림 오차 보정</strong>: 마지막 6회차 급여 지급 시, 1-5회차의 만 원 단위 반올림으로 인해 발생할 수 있는 1회 기본 급여(연봉 ÷ 6)의 미세한 단수 오차를 보정합니다. (※ 이 보정은 순수 나눗셈 반올림 오차를 맞추는 장치이며, 선수가 실적에 따라 정당하게 획득한 +10% 출전 보너스나 -10% 2군 감액 인센티브를 무효화하는 것이 아닙니다.)</li>
+</ul>
+<h2 id="고정-운영비-및-훈련비-지출" class="wiki-heading group relative scroll-mt-24"><a href="#고정-운영비-및-훈련비-지출" class="heading-anchor opacity-0 group-hover:opacity-100 transition-opacity absolute -left-6 top-0 bottom-0 flex items-center text-brand-500 font-bold" aria-hidden="true">#</a><span class="wiki-heading-num text-brand-600 font-bold mr-2 select-none">3.</span>고정 운영비 및 훈련비 지출</h2>
+<p>급여 외에 구단이 매주 지출하는 필수 운영 비용입니다.</p>
+<ul>
+<li><strong><a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생</a> 주간 관리비</strong>: 기획사에 소속된 <a href="/wiki/draft/trainee-recruitment" class="wiki-auto-link">연습생</a> 1인당 <strong>매주 10만 원</strong>이 자동 차감됩니다 (숙소, 식비 등).</li>
+<li><strong>2군 기본 훈련비</strong>: <a href="/wiki/idols/squad-tiers" class="wiki-auto-link">2군 프로</a> 선수 1인당 <strong>매주 10만 원</strong>의 코칭 비용이 발생합니다.</li>
+<li><strong>선택적 2군 집중 훈련비</strong>: 특정 선수의 스탯을 집중 육성하기 위해 지정을 켜둔 경우, 선수당 <strong>매주 15만 원</strong>이 추가로 지출됩니다.</li>
+<li><strong>드래프트 연습생 연봉</strong>: 드래프트에서 지명되어 입단한 유급 연습생의 경우 시즌당 1,000만 원의 기본 연봉이 발생합니다.</li>
+</ul>
+10:{"id":"정규-급여-6회-분할-지급-체계","text":"정규 급여 6회 분할 지급 체계","level":2,"number":"1."}
+11:{"id":"출전-실적에-따른-인센티브-10--10","text":"출전 실적에 따른 인센티브 (+10% / -10%)","level":2,"number":"2."}
+12:{"id":"고정-운영비-및-훈련비-지출","text":"고정 운영비 및 훈련비 지출","level":2,"number":"3."}
+f:["$10","$11","$12"]
+2:["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 w-full","children":["$","div",null,{"className":"flex gap-6 items-start","children":[["$","$L9",null,{"className":"hidden lg:block"}],["$","main",null,{"className":"flex-1 min-w-0","children":["$","article",null,{"className":"bg-white border border-[#DDD8E6] rounded p-6 sm:p-9 shadow-2xs max-w-4xl","children":[["$","div",null,{"className":"mb-4 pb-2.5 border-b border-[#EBE7F2] flex items-center justify-between text-xs text-[#5A5468] flex-wrap gap-2","children":[["$","div",null,{"className":"flex items-center gap-1.5 flex-wrap","children":[["$","span",null,{"className":"font-semibold text-[#58307E] flex items-center gap-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-folder-tree w-3.5 h-3.5","children":[["$","path","hod4my",{"d":"M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","w4yl2u",{"d":"M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"}],["$","path","f2jnh7",{"d":"M3 5a2 2 0 0 0 2 2h3"}],["$","path","k8epm1",{"d":"M3 3v13a2 2 0 0 0 2 2h3"}],"$undefined"]}],"분류:"]}],["$","$L7",null,{"href":"/wiki","className":"text-[#553C9A] hover:underline","children":"IDOL Manager"}],["$","span",null,{"className":"text-[#DDD8E6]","children":"|"}],["$","$L7",null,{"href":"/wiki#category-management","className":"text-[#553C9A] hover:underline font-medium","children":"기획사 경영"}]]}],["$","div",null,{"className":"flex items-center gap-1 text-xs text-[#718096]","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],"$undefined"]}],["$","span",null,{"children":["최근 수정: ","2026-10-27"]}]]}]]}],["$","header",null,{"className":"pb-4 mb-4 border-b border-[#DDD8E6] space-y-2","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 ","title":"게임 기획에서 확정된 공식 규칙입니다.","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-circle-check w-3.5 h-3.5 text-emerald-600","children":[["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],["$","path","dzmm74",{"d":"m9 12 2 2 4-4"}],"$undefined"]}],"확정 규칙"]}],["$","span",null,{"className":"text-xs px-2 py-0.5 rounded bg-[#F1EDF6] text-[#4A2E6D] font-semibold","children":"기획사 경영"}],false]}],["$","h1",null,{"className":"text-2xl sm:text-3xl font-bold text-[#1F192C] tracking-tight","children":"정기 급여 및 구단 운영비 지출"}],["$","p",null,{"className":"text-sm text-[#5A5468] leading-relaxed pt-0.5","children":"4주 주기 6회 급여 지급, 1군 활동 인센티브 +10%/-10%, 훈련비 및 연습생 관리비"}],["$","div",null,{"className":"flex flex-wrap items-center gap-1.5 pt-1","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-tag w-3.5 h-3.5 text-[#A0AEC0]","children":[["$","path","vktsd0",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"}],["$","circle","kqv944",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor"}],"$undefined"]}],[["$","span","급여",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","급여"]}],["$","span","연봉",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","연봉"]}],["$","span","인센티브",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","인센티브"]}],["$","span","훈련비",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","훈련비"]}],["$","span","관리비",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","관리비"]}],["$","span","지출",{"className":"text-xs px-1.5 py-0.5 rounded bg-[#F8F7FA] text-[#5A5468] border border-[#DDD8E6]","children":["#","지출"]}]]]}]]}],["$","$La",null,{"doc":{"title":"정기 급여 및 구단 운영비 지출","description":"4주 주기 6회 급여 지급, 1군 활동 인센티브 +10%/-10%, 훈련비 및 연습생 관리비","category":"기획사 경영","categoryId":"management","tags":["급여","연봉","인센티브","훈련비","관리비","지출"],"updatedAt":"2026-10-27","status":"confirmed","infobox":{"급여 지급 주기":"정규 4, 8, 12, 16, 20, 24주차 (총 6회)","1회 기본 지급액":"시즌 계약 연봉의 1/6","1군 우대 인센티브":"4주 중 1군 3주 이상 활동 시 +10%","2군 감액 조정":"4주 중 2군 3주 이상 체류 시 -10%","연습생 주간 관리비":"선수당 주 10만 원","2군 기본 훈련비":"선수당 주 10만 원","2군 집중 훈련비":"선수당 주 15만 원 추가"},"related":["management/finance","management/debt-liquidation","draft/contracts"],"slug":"management/salary","path":"/wiki/management/salary","content":"$b","rawMarkdown":"$c","htmlContent":"$d","toc":[{"id":"정규-급여-6회-분할-지급-체계","text":"정규 급여 6회 분할 지급 체계","level":2,"number":"1."},{"id":"출전-실적에-따른-인센티브-10--10","text":"출전 실적에 따른 인센티브 (+10% / -10%)","level":2,"number":"2."},{"id":"고정-운영비-및-훈련비-지출","text":"고정 운영비 및 훈련비 지출","level":2,"number":"3."}],"backlinks":[{"slug":"beginner/step-10-midseason-management","title":"10. 시즌 중 선수단과 기획사 운영","category":"처음 시작하기","excerpt":"시즌 중 열리는 FA 및 트레이드 이적 시장, 4주 정기 급여와 주간 후원금 관리, 흑자 경영을 유지하는 노하우"},{"slug":"draft/fa-market","title":"FA 자유계약 및 공개 경쟁 입찰","category":"계약 및 영입","excerpt":"무소속 프로 선수 영입, 최고 연봉 기준 2일간의 공개 입찰 창 및 원소속 우선권"},{"slug":"idols/fatigue-injury","title":"피로 및 부상 위험 관리","category":"아이돌 시스템","excerpt":"3일 연속 출전 피로 페널티, 1군 연속 등록 위험 배수 및 2군 휴식 초기화 원칙"},{"slug":"idols/growth-aging","title":"주간 성장 및 노화 시스템","category":"아이돌 시스템","excerpt":"1군 실전 성장, 2군 훈련, 연습생 육성, 잠재력 격차 추가 성장 및 28세 이상 노화 감소"},{"slug":"idols/squad-tiers","title":"선수단 신분 체계 (1군·2군·연습생)","category":"아이돌 시스템","excerpt":"1군 5명, 2군 최대 11명, 프로 총원 최대 16명 및 인원 제한 없는 연습생 신분 규칙"},{"slug":"management/debt-liquidation","title":"자금 부족, 채무 및 강제 선수 매각","category":"기획사 경영","excerpt":"급여 미지급 시 리그 승점 2점 감점 중징계, 채무 누적 및 최고 연봉자 절반가 강제 매각"},{"slug":"management/finance","title":"기획사 재정 구조 및 후원금","category":"기획사 경영","excerpt":"초기 자금 10억 원, 주간 후원금 1,000만 원, 시즌 종료 보너스 10억 원 및 무차입 경영 원칙"},{"slug":"season/weekly-schedule","title":"주간 요일별 일정","category":"게임 진행 및 일정","excerpt":"정규 시즌 7일 주기의 요일별 활동, 시장 운영, 경기일 및 정산 규칙"}]}}],["$","section",null,{"className":"mt-10 pt-5 border-t border-[#DDD8E6]","children":[["$","div",null,{"className":"flex items-center gap-1.5 font-bold text-xs sm:text-sm text-[#1F192C] mb-3","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open w-4 h-4 text-[#58307E]","children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}],["$","span",null,{"children":"관련 문서"}]]}],["$","div",null,{"className":"grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs","children":[["$","$L7","management/finance",{"href":"/wiki/management/finance","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"기획사 재정 구조 및 후원금"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"초기 자금 10억 원, 주간 후원금 1,000만 원, 시즌 종료 보너스 10억 원 및 무차입 경영 원칙"}]]}],["$","$L7","management/debt-liquidation",{"href":"/wiki/management/debt-liquidation","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"자금 부족, 채무 및 강제 선수 매각"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"급여 미지급 시 리그 승점 2점 감점 중징계, 채무 누적 및 최고 연봉자 절반가 강제 매각"}]]}],["$","$L7","draft/contracts",{"href":"/wiki/draft/contracts","className":"p-3 rounded border border-[#DDD8E6] bg-[#FAFAFD] hover:bg-[#F3EFF8] transition-colors group","children":[["$","div",null,{"className":"font-bold text-[#212529] group-hover:text-[#553C9A] truncate","children":"시장연봉 산정 및 계약 협상 공식"}],["$","div",null,{"className":"text-[11px] text-[#718096] line-clamp-2 mt-1 leading-relaxed","children":"현재 실력(CA)과 최고 스탯 기준 시장연봉 산출 clamp 공식 및 제안 수락 확률 곡선"}]]}]]}]]}],["$","nav",null,{"className":"mt-8 pt-5 border-t border-[#DDD8E6] flex items-center justify-between gap-4 text-xs","children":[["$","div",null,{}],["$","$L7",null,{"href":"/wiki/management/finance","className":"flex items-center gap-1.5 p-2 rounded border border-[#DDD8E6] hover:bg-[#F5F2F9] text-[#5A5468] hover:text-[#212529] transition-colors max-w-[48%] ml-auto","children":[["$","div",null,{"className":"text-right truncate","children":[["$","div",null,{"className":"text-[10px] text-[#A0AEC0]","children":"다음 문서"}],["$","div",null,{"className":"font-semibold text-[#212529] truncate","children":"기획사 재정 구조 및 후원금"}]]}],["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-chevron-right w-4 h-4 flex-shrink-0","children":[["$","path","mthhwq",{"d":"m9 18 6-6-6-6"}],"$undefined"]}]]}]]}]]}]}],["$","$Le",null,{"toc":"$f"}]]}]}]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","1",{"name":"theme-color","content":"#8B5CF6"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"정기 급여 및 구단 운영비 지출 — IDOL Manager Wiki | IDOL Manager Wiki"}],["$","meta","4",{"name":"description","content":"4주 주기 6회 급여 지급, 1군 활동 인센티브 +10%/-10%, 훈련비 및 연습생 관리비"}],["$","meta","5",{"name":"author","content":"IDOL Manager Team"}],["$","meta","6",{"name":"keywords","content":"IDOL Manager,아이돌 매니저,아이돌 기획사 시뮬레이션,IDOL Manager 공략,IDOL Manager 위키"}],["$","meta","7",{"property":"og:title","content":"정기 급여 및 구단 운영비 지출 — IDOL Manager Wiki"}],["$","meta","8",{"property":"og:description","content":"4주 주기 6회 급여 지급, 1군 활동 인센티브 +10%/-10%, 훈련비 및 연습생 관리비"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"정기 급여 및 구단 운영비 지출 — IDOL Manager Wiki"}],["$","meta","12",{"name":"twitter:description","content":"4주 주기 6회 급여 지급, 1군 활동 인센티브 +10%/-10%, 훈련비 및 연습생 관리비"}]]
+1:null
