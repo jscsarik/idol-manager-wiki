@@ -68,13 +68,13 @@ export default function HomePage() {
     },
   ];
 
-  // 30주 시즌 진행 구조 타임라인 (최신 v0.38.0 / DB 37 기준 6개 구간)
+  // 30주 시즌 진행 구조 타임라인 (최신 v0.40.1 / DB 42 기준)
   const seasonTimeline = [
     {
       step: "1단계",
       title: "시즌 준비",
-      period: "1주",
-      desc: "창단 및 개막 준비, 로스터 정비, 연습생 신청",
+      period: "2주",
+      desc: "영입·드래프트·FA 주간(1주) 및 개막 로스터 편성(2주) · 시즌1은 창단 1주",
       slug: "season/founding-prep",
       badge: "개막 전야",
     },
@@ -90,7 +90,7 @@ export default function HomePage() {
       step: "3단계",
       title: "중간 정비",
       period: "1주",
-      desc: "전반기 결산, 부상·피로 초기화, 금요일 한정 FA 개장",
+      desc: "부상·피로 초기화, 중간 이적시장(월-수), 연습생 훈련소, 금요일 FA",
       slug: "season/weekly-schedule",
       badge: "재정비",
     },
@@ -112,9 +112,9 @@ export default function HomePage() {
     },
     {
       step: "6단계",
-      title: "비시즌",
+      title: "차기 시즌 준비(영입)",
       period: "1주",
-      desc: "신규 70명 유입, 3R 통합 드래프트, FA 시장 (7일 압축)",
+      desc: "신규 70명 유입, 우선 재계약, 3R 통합 드래프트, FA 시장",
       slug: "season/offseason",
       badge: "전력 보강",
     },
@@ -297,7 +297,7 @@ export default function HomePage() {
 
         {/* 30주 규정 안내 노트 */}
         <div className="p-3 bg-[#FAF9FD] border border-[#DDD8E6] rounded-lg text-xs text-[#5A5468] leading-relaxed break-keep">
-          <strong className="text-[#321C4D]">안내:</strong> 최신 공식 배포본 v0.38.0(DB 37) 기준으로 정규 12주차·24주차 나이 분산 정산(연간 +2세), 중간 정비 1주(부상·피로 초기화 및 금요일 한정 FA), 비시즌 1주 압축 일정이 적용된 30주 구조(총 210일 고정 체계)로 운영됩니다. 구버전 세이브(31-32주)는 진행 중인 시즌을 완료한 뒤 다음 시즌부터 30주 구조로 자동 전환됩니다.
+          <strong className="text-[#321C4D]">안내:</strong> 최신 공식 배포본 v0.40.1(DB 42) 기준으로 시즌 2부터 영입 주간이 통합된 2주 시즌 준비(1-2주) + 정규 24주 + 중간 정비 1주(중간 이적시장·연습생 훈련소·금요일 FA) + 포스트시즌 3주의 30주(210일) 순환 체계로 운영됩니다. 구버전 세이브는 진행 중인 시즌을 완료한 뒤 새 캘린더로 자동 전환됩니다.
         </div>
       </section>
 
