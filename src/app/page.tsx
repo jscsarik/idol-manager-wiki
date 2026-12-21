@@ -68,14 +68,14 @@ export default function HomePage() {
     },
   ];
 
-  // 30주 시즌 진행 구조 타임라인 (최신 v0.40.1 / DB 42 기준)
+  // 30주 시즌 진행 구조 타임라인 (최신 v0.40.2 / DB 43 기준)
   const seasonTimeline = [
     {
       step: "1단계",
-      title: "시즌 준비",
-      period: "2주",
-      desc: "영입·드래프트·FA 주간(1주) 및 개막 로스터 편성(2주) · 시즌1은 창단 1주",
-      slug: "season/founding-prep",
+      title: "시즌 준비 (정비)",
+      period: "1주",
+      desc: "신규 70명(월) · 3R 드래프트(화) · 우선 재계약(수) · 정비 FA(목-토) · 확정(일)",
+      slug: "season/offseason",
       badge: "개막 전야",
     },
     {
@@ -90,15 +90,15 @@ export default function HomePage() {
       step: "3단계",
       title: "중간 정비",
       period: "1주",
-      desc: "부상·피로 초기화, 중간 이적시장(월-수), 연습생 훈련소, 금요일 FA",
+      desc: "부상·피로 초기화, 중간 이적시장(월-수), 연습생 훈련소, 정비 FA(목-토)",
       slug: "season/weekly-schedule",
       badge: "재정비",
     },
     {
       step: "4단계",
       title: "정규 후반기",
-      period: "12주",
-      desc: "13-24주차 경기, 특별전 3회, 24주차 나이 +1",
+      period: "13주",
+      desc: "13-25주차 경기(총 610경기), 특별전 3회, 24주차 나이 +1",
       slug: "season/regular-league",
       badge: "순위 경쟁",
     },
@@ -112,10 +112,10 @@ export default function HomePage() {
     },
     {
       step: "6단계",
-      title: "차기 시즌 준비(영입)",
-      period: "1주",
-      desc: "신규 70명 유입, 우선 재계약, 3R 통합 드래프트, FA 시장",
-      slug: "season/offseason",
+      title: "차기 시즌 준비",
+      period: "연속 순환",
+      desc: "포스트시즌 종료 직후 다음 시즌 준비 주간(월-일)으로 즉시 연결",
+      slug: "season/structure",
       badge: "전력 보강",
     },
   ];
@@ -297,7 +297,7 @@ export default function HomePage() {
 
         {/* 30주 규정 안내 노트 */}
         <div className="p-3 bg-[#FAF9FD] border border-[#DDD8E6] rounded-lg text-xs text-[#5A5468] leading-relaxed break-keep">
-          <strong className="text-[#321C4D]">안내:</strong> 최신 공식 배포본 v0.40.1(DB 42) 기준으로 시즌 2부터 영입 주간이 통합된 2주 시즌 준비(1-2주) + 정규 24주 + 중간 정비 1주(중간 이적시장·연습생 훈련소·금요일 FA) + 포스트시즌 3주의 30주(210일) 순환 체계로 운영됩니다. 구버전 세이브는 진행 중인 시즌을 완료한 뒤 새 캘린더로 자동 전환됩니다.
+          <strong className="text-[#321C4D]">안내:</strong> 최신 버전 v0.40.2(DB 43) 기준으로 시즌 준비 1주 + 정규 전반기 12주 + 중간 정비 1주(중간 이적시장·연습생 훈련소·목-토 정비 FA) + 정규 후반기 13주(총 25주 610경기) + 포스트시즌 3주의 30주(210일) 순환 체계로 운영됩니다. 구버전 세이브는 진행 중인 시즌을 완료한 뒤 새 캘린더로 자동 전환됩니다.
         </div>
       </section>
 
