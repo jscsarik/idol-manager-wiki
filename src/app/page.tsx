@@ -68,7 +68,7 @@ export default function HomePage() {
     },
   ];
 
-  // 30주 시즌 진행 구조 타임라인 (최신 v0.40.2 / DB 43 기준)
+  // 30주 시즌 진행 구조 타임라인 (최신 v0.41.0 / DB 44 기준)
   const seasonTimeline = [
     {
       step: "1단계",
@@ -297,7 +297,7 @@ export default function HomePage() {
 
         {/* 30주 규정 안내 노트 */}
         <div className="p-3 bg-[#FAF9FD] border border-[#DDD8E6] rounded-lg text-xs text-[#5A5468] leading-relaxed break-keep">
-          <strong className="text-[#321C4D]">안내:</strong> 최신 버전 v0.40.2(DB 43) 기준으로 시즌 준비 1주 + 정규 전반기 12주 + 중간 정비 1주(중간 이적시장·연습생 훈련소·목-토 정비 FA) + 정규 후반기 13주(총 25주 610경기) + 포스트시즌 3주의 30주(210일) 순환 체계로 운영됩니다. 구버전 세이브는 진행 중인 시즌을 완료한 뒤 새 캘린더로 자동 전환됩니다.
+          <strong className="text-[#321C4D]">안내:</strong> 최신 공식 배포본 v0.41.0(DB 44) 기준으로 시즌 준비 1주 + 정규 전반기 12주 + 중간 정비 1주(중간 이적시장·연습생 훈련소·목-토 정비 FA) + 정규 후반기 13주(총 25주 610경기) + 포스트시즌 3주의 30주(210일) 순환 체계로 운영됩니다. 구버전 세이브는 진행 중인 시즌을 완료한 뒤 새 캘린더로 자동 전환됩니다.
         </div>
       </section>
 
